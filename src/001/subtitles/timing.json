@@ -1,0 +1,2619 @@
+{
+ "frames": 3714,
+ "fps": 30,
+ "startsF": [
+  0,
+  145,
+  478,
+  870,
+  1229,
+  1688,
+  1889,
+  2247,
+  2565,
+  3015,
+  3213,
+  3714
+ ],
+ "words": [
+  {
+   "text": "У",
+   "startMs": 105,
+   "endMs": 185,
+   "timestampMs": 105,
+   "confidence": null
+  },
+  {
+   "text": "землян",
+   "startMs": 265,
+   "endMs": 585,
+   "timestampMs": 265,
+   "confidence": null
+  },
+  {
+   "text": "принято",
+   "startMs": 665,
+   "endMs": 985,
+   "timestampMs": 665,
+   "confidence": null
+  },
+  {
+   "text": "покупать",
+   "startMs": 1025,
+   "endMs": 1465,
+   "timestampMs": 1025,
+   "confidence": null
+  },
+  {
+   "text": "вещи",
+   "startMs": 1625,
+   "endMs": 1865,
+   "timestampMs": 1625,
+   "confidence": null
+  },
+  {
+   "text": "даже",
+   "startMs": 1945,
+   "endMs": 2185,
+   "timestampMs": 1945,
+   "confidence": null
+  },
+  {
+   "text": "тогда,",
+   "startMs": 2265,
+   "endMs": 2825,
+   "timestampMs": 2265,
+   "confidence": null
+  },
+  {
+   "text": "когда",
+   "startMs": 2865,
+   "endMs": 3065,
+   "timestampMs": 2865,
+   "confidence": null
+  },
+  {
+   "text": "у",
+   "startMs": 3105,
+   "endMs": 3145,
+   "timestampMs": 3105,
+   "confidence": null
+  },
+  {
+   "text": "них",
+   "startMs": 3225,
+   "endMs": 3385,
+   "timestampMs": 3225,
+   "confidence": null
+  },
+  {
+   "text": "ещё",
+   "startMs": 3465,
+   "endMs": 3625,
+   "timestampMs": 3465,
+   "confidence": null
+  },
+  {
+   "text": "нет",
+   "startMs": 3705,
+   "endMs": 3945,
+   "timestampMs": 3705,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 3985,
+   "endMs": 4025,
+   "timestampMs": 3985,
+   "confidence": null
+  },
+  {
+   "text": "них",
+   "startMs": 4105,
+   "endMs": 4265,
+   "timestampMs": 4105,
+   "confidence": null
+  },
+  {
+   "text": "денег.",
+   "startMs": 4385,
+   "endMs": 4800,
+   "timestampMs": 4385,
+   "confidence": null
+  },
+  {
+   "text": "Для",
+   "startMs": 4935,
+   "endMs": 5095,
+   "timestampMs": 4935,
+   "confidence": null
+  },
+  {
+   "text": "этого",
+   "startMs": 5175,
+   "endMs": 5415,
+   "timestampMs": 5175,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 5455,
+   "endMs": 5495,
+   "timestampMs": 5455,
+   "confidence": null
+  },
+  {
+   "text": "планете",
+   "startMs": 5575,
+   "endMs": 5895,
+   "timestampMs": 5575,
+   "confidence": null
+  },
+  {
+   "text": "Земля",
+   "startMs": 5975,
+   "endMs": 6295,
+   "timestampMs": 5975,
+   "confidence": null
+  },
+  {
+   "text": "существуют",
+   "startMs": 6335,
+   "endMs": 6855,
+   "timestampMs": 6335,
+   "confidence": null
+  },
+  {
+   "text": "специальные",
+   "startMs": 6935,
+   "endMs": 7495,
+   "timestampMs": 6935,
+   "confidence": null
+  },
+  {
+   "text": "учреждения",
+   "startMs": 7575,
+   "endMs": 8295,
+   "timestampMs": 7575,
+   "confidence": null
+  },
+  {
+   "text": "—",
+   "startMs": 8475,
+   "endMs": 8515,
+   "timestampMs": 8475,
+   "confidence": null
+  },
+  {
+   "text": "банки.",
+   "startMs": 8555,
+   "endMs": 9070,
+   "timestampMs": 8555,
+   "confidence": null
+  },
+  {
+   "text": "Они",
+   "startMs": 9185,
+   "endMs": 9345,
+   "timestampMs": 9185,
+   "confidence": null
+  },
+  {
+   "text": "помогают",
+   "startMs": 9425,
+   "endMs": 9825,
+   "timestampMs": 9425,
+   "confidence": null
+  },
+  {
+   "text": "землянам",
+   "startMs": 9905,
+   "endMs": 10305,
+   "timestampMs": 9905,
+   "confidence": null
+  },
+  {
+   "text": "хранить",
+   "startMs": 10425,
+   "endMs": 10705,
+   "timestampMs": 10425,
+   "confidence": null
+  },
+  {
+   "text": "деньги,",
+   "startMs": 10785,
+   "endMs": 11345,
+   "timestampMs": 10785,
+   "confidence": null
+  },
+  {
+   "text": "переводить",
+   "startMs": 11385,
+   "endMs": 11745,
+   "timestampMs": 11385,
+   "confidence": null
+  },
+  {
+   "text": "их",
+   "startMs": 11825,
+   "endMs": 11905,
+   "timestampMs": 11825,
+   "confidence": null
+  },
+  {
+   "text": "друг",
+   "startMs": 11945,
+   "endMs": 12065,
+   "timestampMs": 11945,
+   "confidence": null
+  },
+  {
+   "text": "другу",
+   "startMs": 12145,
+   "endMs": 12465,
+   "timestampMs": 12145,
+   "confidence": null
+  },
+  {
+   "text": "и",
+   "startMs": 12625,
+   "endMs": 12705,
+   "timestampMs": 12625,
+   "confidence": null
+  },
+  {
+   "text": "получать",
+   "startMs": 12745,
+   "endMs": 13185,
+   "timestampMs": 12745,
+   "confidence": null
+  },
+  {
+   "text": "средства",
+   "startMs": 13225,
+   "endMs": 13665,
+   "timestampMs": 13225,
+   "confidence": null
+  },
+  {
+   "text": "в",
+   "startMs": 13692,
+   "endMs": 13718,
+   "timestampMs": 13692,
+   "confidence": null
+  },
+  {
+   "text": "долг.",
+   "startMs": 13745,
+   "endMs": 14210,
+   "timestampMs": 13745,
+   "confidence": null
+  },
+  {
+   "text": "Но",
+   "startMs": 14355,
+   "endMs": 14595,
+   "timestampMs": 14355,
+   "confidence": null
+  },
+  {
+   "text": "как",
+   "startMs": 14755,
+   "endMs": 14915,
+   "timestampMs": 14755,
+   "confidence": null
+  },
+  {
+   "text": "это",
+   "startMs": 14995,
+   "endMs": 15075,
+   "timestampMs": 14995,
+   "confidence": null
+  },
+  {
+   "text": "работает?",
+   "startMs": 15155,
+   "endMs": 15865,
+   "timestampMs": 15155,
+   "confidence": null
+  },
+  {
+   "text": "Представим,",
+   "startMs": 16025,
+   "endMs": 16545,
+   "timestampMs": 16025,
+   "confidence": null
+  },
+  {
+   "text": "что",
+   "startMs": 16585,
+   "endMs": 16665,
+   "timestampMs": 16585,
+   "confidence": null
+  },
+  {
+   "text": "землянин",
+   "startMs": 16745,
+   "endMs": 17225,
+   "timestampMs": 16745,
+   "confidence": null
+  },
+  {
+   "text": "накопил",
+   "startMs": 17305,
+   "endMs": 17705,
+   "timestampMs": 17305,
+   "confidence": null
+  },
+  {
+   "text": "сто",
+   "startMs": 17785,
+   "endMs": 18025,
+   "timestampMs": 17785,
+   "confidence": null
+  },
+  {
+   "text": "тысяч",
+   "startMs": 18185,
+   "endMs": 18505,
+   "timestampMs": 18185,
+   "confidence": null
+  },
+  {
+   "text": "денежных",
+   "startMs": 18585,
+   "endMs": 18985,
+   "timestampMs": 18585,
+   "confidence": null
+  },
+  {
+   "text": "единиц.",
+   "startMs": 19065,
+   "endMs": 19670,
+   "timestampMs": 19065,
+   "confidence": null
+  },
+  {
+   "text": "Вместо",
+   "startMs": 19805,
+   "endMs": 20085,
+   "timestampMs": 19805,
+   "confidence": null
+  },
+  {
+   "text": "того",
+   "startMs": 20125,
+   "endMs": 20285,
+   "timestampMs": 20125,
+   "confidence": null
+  },
+  {
+   "text": "чтобы",
+   "startMs": 20365,
+   "endMs": 20605,
+   "timestampMs": 20365,
+   "confidence": null
+  },
+  {
+   "text": "хранить",
+   "startMs": 20725,
+   "endMs": 20925,
+   "timestampMs": 20725,
+   "confidence": null
+  },
+  {
+   "text": "их",
+   "startMs": 21005,
+   "endMs": 21085,
+   "timestampMs": 21005,
+   "confidence": null
+  },
+  {
+   "text": "дома,",
+   "startMs": 21165,
+   "endMs": 21645,
+   "timestampMs": 21165,
+   "confidence": null
+  },
+  {
+   "text": "он",
+   "startMs": 21725,
+   "endMs": 21805,
+   "timestampMs": 21725,
+   "confidence": null
+  },
+  {
+   "text": "размещает",
+   "startMs": 21885,
+   "endMs": 22365,
+   "timestampMs": 21885,
+   "confidence": null
+  },
+  {
+   "text": "деньги",
+   "startMs": 22445,
+   "endMs": 22725,
+   "timestampMs": 22445,
+   "confidence": null
+  },
+  {
+   "text": "в",
+   "startMs": 22765,
+   "endMs": 22845,
+   "timestampMs": 22765,
+   "confidence": null
+  },
+  {
+   "text": "банке.",
+   "startMs": 22965,
+   "endMs": 23325,
+   "timestampMs": 22965,
+   "confidence": null
+  },
+  {
+   "text": "За",
+   "startMs": 23545,
+   "endMs": 23705,
+   "timestampMs": 23545,
+   "confidence": null
+  },
+  {
+   "text": "это",
+   "startMs": 23785,
+   "endMs": 24025,
+   "timestampMs": 23785,
+   "confidence": null
+  },
+  {
+   "text": "банк",
+   "startMs": 24185,
+   "endMs": 24425,
+   "timestampMs": 24185,
+   "confidence": null
+  },
+  {
+   "text": "может",
+   "startMs": 24505,
+   "endMs": 24745,
+   "timestampMs": 24505,
+   "confidence": null
+  },
+  {
+   "text": "начислять",
+   "startMs": 24825,
+   "endMs": 25225,
+   "timestampMs": 24825,
+   "confidence": null
+  },
+  {
+   "text": "ему",
+   "startMs": 25305,
+   "endMs": 25425,
+   "timestampMs": 25305,
+   "confidence": null
+  },
+  {
+   "text": "проценты.",
+   "startMs": 25465,
+   "endMs": 26040,
+   "timestampMs": 25465,
+   "confidence": null
+  },
+  {
+   "text": "Земляне",
+   "startMs": 26185,
+   "endMs": 26665,
+   "timestampMs": 26185,
+   "confidence": null
+  },
+  {
+   "text": "называют",
+   "startMs": 26718,
+   "endMs": 27145,
+   "timestampMs": 26718,
+   "confidence": null
+  },
+  {
+   "text": "такую",
+   "startMs": 27198,
+   "endMs": 27465,
+   "timestampMs": 27198,
+   "confidence": null
+  },
+  {
+   "text": "услугу",
+   "startMs": 27545,
+   "endMs": 28025,
+   "timestampMs": 27545,
+   "confidence": null
+  },
+  {
+   "text": "вкладом.",
+   "startMs": 28185,
+   "endMs": 28905,
+   "timestampMs": 28185,
+   "confidence": null
+  },
+  {
+   "text": "В",
+   "startMs": 29075,
+   "endMs": 29155,
+   "timestampMs": 29075,
+   "confidence": null
+  },
+  {
+   "text": "это",
+   "startMs": 29195,
+   "endMs": 29315,
+   "timestampMs": 29195,
+   "confidence": null
+  },
+  {
+   "text": "же",
+   "startMs": 29355,
+   "endMs": 29395,
+   "timestampMs": 29355,
+   "confidence": null
+  },
+  {
+   "text": "время",
+   "startMs": 29475,
+   "endMs": 29795,
+   "timestampMs": 29475,
+   "confidence": null
+  },
+  {
+   "text": "другому",
+   "startMs": 29955,
+   "endMs": 30355,
+   "timestampMs": 29955,
+   "confidence": null
+  },
+  {
+   "text": "землянину",
+   "startMs": 30435,
+   "endMs": 30915,
+   "timestampMs": 30435,
+   "confidence": null
+  },
+  {
+   "text": "нужны",
+   "startMs": 30995,
+   "endMs": 31315,
+   "timestampMs": 30995,
+   "confidence": null
+  },
+  {
+   "text": "деньги",
+   "startMs": 31355,
+   "endMs": 31635,
+   "timestampMs": 31355,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 31675,
+   "endMs": 31715,
+   "timestampMs": 31675,
+   "confidence": null
+  },
+  {
+   "text": "покупку",
+   "startMs": 31795,
+   "endMs": 32155,
+   "timestampMs": 31795,
+   "confidence": null
+  },
+  {
+   "text": "жилища.",
+   "startMs": 32195,
+   "endMs": 32850,
+   "timestampMs": 32195,
+   "confidence": null
+  },
+  {
+   "text": "Но",
+   "startMs": 33005,
+   "endMs": 33165,
+   "timestampMs": 33005,
+   "confidence": null
+  },
+  {
+   "text": "нужной",
+   "startMs": 33245,
+   "endMs": 33565,
+   "timestampMs": 33245,
+   "confidence": null
+  },
+  {
+   "text": "суммы",
+   "startMs": 33645,
+   "endMs": 33965,
+   "timestampMs": 33645,
+   "confidence": null
+  },
+  {
+   "text": "у",
+   "startMs": 34045,
+   "endMs": 34085,
+   "timestampMs": 34045,
+   "confidence": null
+  },
+  {
+   "text": "него",
+   "startMs": 34125,
+   "endMs": 34285,
+   "timestampMs": 34125,
+   "confidence": null
+  },
+  {
+   "text": "нет.",
+   "startMs": 34365,
+   "endMs": 34685,
+   "timestampMs": 34365,
+   "confidence": null
+  },
+  {
+   "text": "Банк",
+   "startMs": 34945,
+   "endMs": 35265,
+   "timestampMs": 34945,
+   "confidence": null
+  },
+  {
+   "text": "предлагает",
+   "startMs": 35318,
+   "endMs": 35745,
+   "timestampMs": 35318,
+   "confidence": null
+  },
+  {
+   "text": "получить",
+   "startMs": 35785,
+   "endMs": 36145,
+   "timestampMs": 35785,
+   "confidence": null
+  },
+  {
+   "text": "деньги",
+   "startMs": 36225,
+   "endMs": 36465,
+   "timestampMs": 36225,
+   "confidence": null
+  },
+  {
+   "text": "сейчас,",
+   "startMs": 36545,
+   "endMs": 37185,
+   "timestampMs": 36545,
+   "confidence": null
+  },
+  {
+   "text": "а",
+   "startMs": 37225,
+   "endMs": 37265,
+   "timestampMs": 37225,
+   "confidence": null
+  },
+  {
+   "text": "вернуть",
+   "startMs": 37385,
+   "endMs": 37665,
+   "timestampMs": 37385,
+   "confidence": null
+  },
+  {
+   "text": "их",
+   "startMs": 37745,
+   "endMs": 37825,
+   "timestampMs": 37745,
+   "confidence": null
+  },
+  {
+   "text": "постепенно.",
+   "startMs": 37865,
+   "endMs": 38630,
+   "timestampMs": 37865,
+   "confidence": null
+  },
+  {
+   "text": "Земляне",
+   "startMs": 38775,
+   "endMs": 39255,
+   "timestampMs": 38775,
+   "confidence": null
+  },
+  {
+   "text": "называют",
+   "startMs": 39295,
+   "endMs": 39735,
+   "timestampMs": 39295,
+   "confidence": null
+  },
+  {
+   "text": "это",
+   "startMs": 39815,
+   "endMs": 40055,
+   "timestampMs": 39815,
+   "confidence": null
+  },
+  {
+   "text": "кредитом.",
+   "startMs": 40215,
+   "endMs": 40930,
+   "timestampMs": 40215,
+   "confidence": null
+  },
+  {
+   "text": "Разумеется,",
+   "startMs": 41045,
+   "endMs": 41765,
+   "timestampMs": 41045,
+   "confidence": null
+  },
+  {
+   "text": "не",
+   "startMs": 41845,
+   "endMs": 41925,
+   "timestampMs": 41845,
+   "confidence": null
+  },
+  {
+   "text": "бесплатно.",
+   "startMs": 41965,
+   "endMs": 42565,
+   "timestampMs": 41965,
+   "confidence": null
+  },
+  {
+   "text": "Допустим,",
+   "startMs": 42795,
+   "endMs": 43435,
+   "timestampMs": 42795,
+   "confidence": null
+  },
+  {
+   "text": "землянин",
+   "startMs": 43515,
+   "endMs": 43915,
+   "timestampMs": 43515,
+   "confidence": null
+  },
+  {
+   "text": "получает",
+   "startMs": 43955,
+   "endMs": 44475,
+   "timestampMs": 43955,
+   "confidence": null
+  },
+  {
+   "text": "сто",
+   "startMs": 44595,
+   "endMs": 44715,
+   "timestampMs": 44595,
+   "confidence": null
+  },
+  {
+   "text": "тысяч",
+   "startMs": 44875,
+   "endMs": 45115,
+   "timestampMs": 44875,
+   "confidence": null
+  },
+  {
+   "text": "денежных",
+   "startMs": 45275,
+   "endMs": 45675,
+   "timestampMs": 45275,
+   "confidence": null
+  },
+  {
+   "text": "единиц,",
+   "startMs": 45835,
+   "endMs": 46395,
+   "timestampMs": 45835,
+   "confidence": null
+  },
+  {
+   "text": "а",
+   "startMs": 46435,
+   "endMs": 46475,
+   "timestampMs": 46435,
+   "confidence": null
+  },
+  {
+   "text": "по",
+   "startMs": 46515,
+   "endMs": 46555,
+   "timestampMs": 46515,
+   "confidence": null
+  },
+  {
+   "text": "договору",
+   "startMs": 46595,
+   "endMs": 47115,
+   "timestampMs": 46595,
+   "confidence": null
+  },
+  {
+   "text": "должен",
+   "startMs": 47195,
+   "endMs": 47435,
+   "timestampMs": 47195,
+   "confidence": null
+  },
+  {
+   "text": "вернуть",
+   "startMs": 47515,
+   "endMs": 47835,
+   "timestampMs": 47515,
+   "confidence": null
+  },
+  {
+   "text": "сто",
+   "startMs": 47995,
+   "endMs": 48155,
+   "timestampMs": 47995,
+   "confidence": null
+  },
+  {
+   "text": "двадцать",
+   "startMs": 48235,
+   "endMs": 48662,
+   "timestampMs": 48235,
+   "confidence": null
+  },
+  {
+   "text": "тысяч.",
+   "startMs": 48715,
+   "endMs": 49230,
+   "timestampMs": 48715,
+   "confidence": null
+  },
+  {
+   "text": "Дополнительные",
+   "startMs": 49395,
+   "endMs": 50035,
+   "timestampMs": 49395,
+   "confidence": null
+  },
+  {
+   "text": "двадцать",
+   "startMs": 50115,
+   "endMs": 50435,
+   "timestampMs": 50115,
+   "confidence": null
+  },
+  {
+   "text": "тысяч",
+   "startMs": 50595,
+   "endMs": 50835,
+   "timestampMs": 50595,
+   "confidence": null
+  },
+  {
+   "text": "в",
+   "startMs": 50915,
+   "endMs": 50955,
+   "timestampMs": 50915,
+   "confidence": null
+  },
+  {
+   "text": "нашем",
+   "startMs": 50995,
+   "endMs": 51155,
+   "timestampMs": 50995,
+   "confidence": null
+  },
+  {
+   "text": "примере",
+   "startMs": 51235,
+   "endMs": 51635,
+   "timestampMs": 51235,
+   "confidence": null
+  },
+  {
+   "text": "—",
+   "startMs": 51815,
+   "endMs": 51868,
+   "timestampMs": 51815,
+   "confidence": null
+  },
+  {
+   "text": "плата",
+   "startMs": 51922,
+   "endMs": 52215,
+   "timestampMs": 51922,
+   "confidence": null
+  },
+  {
+   "text": "за",
+   "startMs": 52375,
+   "endMs": 52455,
+   "timestampMs": 52375,
+   "confidence": null
+  },
+  {
+   "text": "пользование",
+   "startMs": 52535,
+   "endMs": 53095,
+   "timestampMs": 52535,
+   "confidence": null
+  },
+  {
+   "text": "деньгами.",
+   "startMs": 53135,
+   "endMs": 53660,
+   "timestampMs": 53135,
+   "confidence": null
+  },
+  {
+   "text": "Земляне",
+   "startMs": 53815,
+   "endMs": 54295,
+   "timestampMs": 53815,
+   "confidence": null
+  },
+  {
+   "text": "называют",
+   "startMs": 54335,
+   "endMs": 54775,
+   "timestampMs": 54335,
+   "confidence": null
+  },
+  {
+   "text": "её",
+   "startMs": 54855,
+   "endMs": 55095,
+   "timestampMs": 54855,
+   "confidence": null
+  },
+  {
+   "text": "процентами.",
+   "startMs": 55255,
+   "endMs": 56095,
+   "timestampMs": 55255,
+   "confidence": null
+  },
+  {
+   "text": "Банк",
+   "startMs": 56345,
+   "endMs": 56665,
+   "timestampMs": 56345,
+   "confidence": null
+  },
+  {
+   "text": "может",
+   "startMs": 56745,
+   "endMs": 56905,
+   "timestampMs": 56745,
+   "confidence": null
+  },
+  {
+   "text": "зарабатывать",
+   "startMs": 56985,
+   "endMs": 57545,
+   "timestampMs": 56985,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 57585,
+   "endMs": 57625,
+   "timestampMs": 57585,
+   "confidence": null
+  },
+  {
+   "text": "разнице",
+   "startMs": 57705,
+   "endMs": 58105,
+   "timestampMs": 57705,
+   "confidence": null
+  },
+  {
+   "text": "между",
+   "startMs": 58185,
+   "endMs": 58345,
+   "timestampMs": 58185,
+   "confidence": null
+  },
+  {
+   "text": "процентами",
+   "startMs": 58425,
+   "endMs": 58985,
+   "timestampMs": 58425,
+   "confidence": null
+  },
+  {
+   "text": "по",
+   "startMs": 59025,
+   "endMs": 59065,
+   "timestampMs": 59025,
+   "confidence": null
+  },
+  {
+   "text": "кредитам",
+   "startMs": 59145,
+   "endMs": 59625,
+   "timestampMs": 59145,
+   "confidence": null
+  },
+  {
+   "text": "и",
+   "startMs": 59665,
+   "endMs": 59705,
+   "timestampMs": 59665,
+   "confidence": null
+  },
+  {
+   "text": "вкладам,",
+   "startMs": 59785,
+   "endMs": 60445,
+   "timestampMs": 59785,
+   "confidence": null
+  },
+  {
+   "text": "а",
+   "startMs": 60485,
+   "endMs": 60525,
+   "timestampMs": 60485,
+   "confidence": null
+  },
+  {
+   "text": "также",
+   "startMs": 60605,
+   "endMs": 60925,
+   "timestampMs": 60605,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 61005,
+   "endMs": 61085,
+   "timestampMs": 61005,
+   "confidence": null
+  },
+  {
+   "text": "различных",
+   "startMs": 61165,
+   "endMs": 61645,
+   "timestampMs": 61165,
+   "confidence": null
+  },
+  {
+   "text": "финансовых",
+   "startMs": 61725,
+   "endMs": 62205,
+   "timestampMs": 61725,
+   "confidence": null
+  },
+  {
+   "text": "услугах.",
+   "startMs": 62245,
+   "endMs": 62845,
+   "timestampMs": 62245,
+   "confidence": null
+  },
+  {
+   "text": "Любопытно,",
+   "startMs": 63045,
+   "endMs": 63685,
+   "timestampMs": 63045,
+   "confidence": null
+  },
+  {
+   "text": "что",
+   "startMs": 63765,
+   "endMs": 63845,
+   "timestampMs": 63765,
+   "confidence": null
+  },
+  {
+   "text": "при",
+   "startMs": 63925,
+   "endMs": 64085,
+   "timestampMs": 63925,
+   "confidence": null
+  },
+  {
+   "text": "выдаче",
+   "startMs": 64125,
+   "endMs": 64405,
+   "timestampMs": 64125,
+   "confidence": null
+  },
+  {
+   "text": "кредита",
+   "startMs": 64485,
+   "endMs": 64965,
+   "timestampMs": 64485,
+   "confidence": null
+  },
+  {
+   "text": "банк",
+   "startMs": 65205,
+   "endMs": 65445,
+   "timestampMs": 65205,
+   "confidence": null
+  },
+  {
+   "text": "может",
+   "startMs": 65525,
+   "endMs": 65685,
+   "timestampMs": 65525,
+   "confidence": null
+  },
+  {
+   "text": "создавать",
+   "startMs": 65765,
+   "endMs": 66245,
+   "timestampMs": 65765,
+   "confidence": null
+  },
+  {
+   "text": "новые",
+   "startMs": 66325,
+   "endMs": 66645,
+   "timestampMs": 66325,
+   "confidence": null
+  },
+  {
+   "text": "деньги",
+   "startMs": 66725,
+   "endMs": 67005,
+   "timestampMs": 66725,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 67045,
+   "endMs": 67125,
+   "timestampMs": 67045,
+   "confidence": null
+  },
+  {
+   "text": "банковском",
+   "startMs": 67205,
+   "endMs": 67685,
+   "timestampMs": 67205,
+   "confidence": null
+  },
+  {
+   "text": "счёте.",
+   "startMs": 67765,
+   "endMs": 68200,
+   "timestampMs": 67765,
+   "confidence": null
+  },
+  {
+   "text": "Одновременно",
+   "startMs": 68345,
+   "endMs": 69065,
+   "timestampMs": 68345,
+   "confidence": null
+  },
+  {
+   "text": "возникает",
+   "startMs": 69145,
+   "endMs": 69625,
+   "timestampMs": 69145,
+   "confidence": null
+  },
+  {
+   "text": "долг.",
+   "startMs": 69785,
+   "endMs": 70185,
+   "timestampMs": 69785,
+   "confidence": null
+  },
+  {
+   "text": "Этот",
+   "startMs": 70385,
+   "endMs": 70625,
+   "timestampMs": 70385,
+   "confidence": null
+  },
+  {
+   "text": "процесс",
+   "startMs": 70705,
+   "endMs": 71105,
+   "timestampMs": 70705,
+   "confidence": null
+  },
+  {
+   "text": "ограничен",
+   "startMs": 71185,
+   "endMs": 71665,
+   "timestampMs": 71185,
+   "confidence": null
+  },
+  {
+   "text": "финансовыми",
+   "startMs": 71745,
+   "endMs": 72305,
+   "timestampMs": 71745,
+   "confidence": null
+  },
+  {
+   "text": "правилами",
+   "startMs": 72385,
+   "endMs": 72865,
+   "timestampMs": 72385,
+   "confidence": null
+  },
+  {
+   "text": "и",
+   "startMs": 73025,
+   "endMs": 73065,
+   "timestampMs": 73025,
+   "confidence": null
+  },
+  {
+   "text": "возможностями",
+   "startMs": 73105,
+   "endMs": 73825,
+   "timestampMs": 73105,
+   "confidence": null
+  },
+  {
+   "text": "самого",
+   "startMs": 73905,
+   "endMs": 74225,
+   "timestampMs": 73905,
+   "confidence": null
+  },
+  {
+   "text": "банка.",
+   "startMs": 74305,
+   "endMs": 74785,
+   "timestampMs": 74305,
+   "confidence": null
+  },
+  {
+   "text": "Для",
+   "startMs": 74975,
+   "endMs": 75135,
+   "timestampMs": 74975,
+   "confidence": null
+  },
+  {
+   "text": "землян",
+   "startMs": 75215,
+   "endMs": 75615,
+   "timestampMs": 75215,
+   "confidence": null
+  },
+  {
+   "text": "кредит",
+   "startMs": 75775,
+   "endMs": 76095,
+   "timestampMs": 75775,
+   "confidence": null
+  },
+  {
+   "text": "может",
+   "startMs": 76175,
+   "endMs": 76335,
+   "timestampMs": 76175,
+   "confidence": null
+  },
+  {
+   "text": "быть",
+   "startMs": 76415,
+   "endMs": 76575,
+   "timestampMs": 76415,
+   "confidence": null
+  },
+  {
+   "text": "полезным",
+   "startMs": 76695,
+   "endMs": 77055,
+   "timestampMs": 76695,
+   "confidence": null
+  },
+  {
+   "text": "инструментом.",
+   "startMs": 77135,
+   "endMs": 77820,
+   "timestampMs": 77135,
+   "confidence": null
+  },
+  {
+   "text": "Он",
+   "startMs": 77915,
+   "endMs": 78075,
+   "timestampMs": 77915,
+   "confidence": null
+  },
+  {
+   "text": "позволяет",
+   "startMs": 78155,
+   "endMs": 78555,
+   "timestampMs": 78155,
+   "confidence": null
+  },
+  {
+   "text": "приобрести",
+   "startMs": 78635,
+   "endMs": 79115,
+   "timestampMs": 78635,
+   "confidence": null
+  },
+  {
+   "text": "жилище,",
+   "startMs": 79195,
+   "endMs": 79835,
+   "timestampMs": 79195,
+   "confidence": null
+  },
+  {
+   "text": "открыть",
+   "startMs": 79915,
+   "endMs": 80155,
+   "timestampMs": 79915,
+   "confidence": null
+  },
+  {
+   "text": "предприятие",
+   "startMs": 80235,
+   "endMs": 80955,
+   "timestampMs": 80235,
+   "confidence": null
+  },
+  {
+   "text": "или",
+   "startMs": 81195,
+   "endMs": 81355,
+   "timestampMs": 81195,
+   "confidence": null
+  },
+  {
+   "text": "оплатить",
+   "startMs": 81435,
+   "endMs": 81755,
+   "timestampMs": 81435,
+   "confidence": null
+  },
+  {
+   "text": "необходимую",
+   "startMs": 81835,
+   "endMs": 82395,
+   "timestampMs": 81835,
+   "confidence": null
+  },
+  {
+   "text": "покупку",
+   "startMs": 82475,
+   "endMs": 82875,
+   "timestampMs": 82475,
+   "confidence": null
+  },
+  {
+   "text": "раньше,",
+   "startMs": 82955,
+   "endMs": 83395,
+   "timestampMs": 82955,
+   "confidence": null
+  },
+  {
+   "text": "чем",
+   "startMs": 83435,
+   "endMs": 83515,
+   "timestampMs": 83435,
+   "confidence": null
+  },
+  {
+   "text": "получится",
+   "startMs": 83595,
+   "endMs": 84075,
+   "timestampMs": 83595,
+   "confidence": null
+  },
+  {
+   "text": "накопить",
+   "startMs": 84155,
+   "endMs": 84475,
+   "timestampMs": 84155,
+   "confidence": null
+  },
+  {
+   "text": "нужную",
+   "startMs": 84555,
+   "endMs": 84875,
+   "timestampMs": 84555,
+   "confidence": null
+  },
+  {
+   "text": "сумму.",
+   "startMs": 85035,
+   "endMs": 85440,
+   "timestampMs": 85035,
+   "confidence": null
+  },
+  {
+   "text": "Но",
+   "startMs": 85575,
+   "endMs": 85735,
+   "timestampMs": 85575,
+   "confidence": null
+  },
+  {
+   "text": "есть",
+   "startMs": 85815,
+   "endMs": 86055,
+   "timestampMs": 85815,
+   "confidence": null
+  },
+  {
+   "text": "одна",
+   "startMs": 86135,
+   "endMs": 86375,
+   "timestampMs": 86135,
+   "confidence": null
+  },
+  {
+   "text": "особенность.",
+   "startMs": 86535,
+   "endMs": 87200,
+   "timestampMs": 86535,
+   "confidence": null
+  },
+  {
+   "text": "Каждый",
+   "startMs": 87345,
+   "endMs": 87745,
+   "timestampMs": 87345,
+   "confidence": null
+  },
+  {
+   "text": "новый",
+   "startMs": 87825,
+   "endMs": 88025,
+   "timestampMs": 87825,
+   "confidence": null
+  },
+  {
+   "text": "кредит",
+   "startMs": 88065,
+   "endMs": 88545,
+   "timestampMs": 88065,
+   "confidence": null
+  },
+  {
+   "text": "забирает",
+   "startMs": 88625,
+   "endMs": 89185,
+   "timestampMs": 88625,
+   "confidence": null
+  },
+  {
+   "text": "часть",
+   "startMs": 89265,
+   "endMs": 89585,
+   "timestampMs": 89265,
+   "confidence": null
+  },
+  {
+   "text": "будущих",
+   "startMs": 89665,
+   "endMs": 89985,
+   "timestampMs": 89665,
+   "confidence": null
+  },
+  {
+   "text": "доходов.",
+   "startMs": 90065,
+   "endMs": 90605,
+   "timestampMs": 90065,
+   "confidence": null
+  },
+  {
+   "text": "Если",
+   "startMs": 90845,
+   "endMs": 91085,
+   "timestampMs": 90845,
+   "confidence": null
+  },
+  {
+   "text": "долгов",
+   "startMs": 91165,
+   "endMs": 91485,
+   "timestampMs": 91165,
+   "confidence": null
+  },
+  {
+   "text": "слишком",
+   "startMs": 91565,
+   "endMs": 91885,
+   "timestampMs": 91565,
+   "confidence": null
+  },
+  {
+   "text": "много,",
+   "startMs": 91925,
+   "endMs": 92480,
+   "timestampMs": 91925,
+   "confidence": null
+  },
+  {
+   "text": "после",
+   "startMs": 92555,
+   "endMs": 92795,
+   "timestampMs": 92555,
+   "confidence": null
+  },
+  {
+   "text": "очередной",
+   "startMs": 92875,
+   "endMs": 93275,
+   "timestampMs": 92875,
+   "confidence": null
+  },
+  {
+   "text": "зарплаты",
+   "startMs": 93355,
+   "endMs": 93835,
+   "timestampMs": 93355,
+   "confidence": null
+  },
+  {
+   "text": "у",
+   "startMs": 93915,
+   "endMs": 93955,
+   "timestampMs": 93915,
+   "confidence": null
+  },
+  {
+   "text": "землянина",
+   "startMs": 93995,
+   "endMs": 94475,
+   "timestampMs": 93995,
+   "confidence": null
+  },
+  {
+   "text": "может",
+   "startMs": 94555,
+   "endMs": 94795,
+   "timestampMs": 94555,
+   "confidence": null
+  },
+  {
+   "text": "почти",
+   "startMs": 94915,
+   "endMs": 95115,
+   "timestampMs": 94915,
+   "confidence": null
+  },
+  {
+   "text": "не",
+   "startMs": 95195,
+   "endMs": 95275,
+   "timestampMs": 95195,
+   "confidence": null
+  },
+  {
+   "text": "остаться",
+   "startMs": 95395,
+   "endMs": 95755,
+   "timestampMs": 95395,
+   "confidence": null
+  },
+  {
+   "text": "свободных",
+   "startMs": 95795,
+   "endMs": 96315,
+   "timestampMs": 95795,
+   "confidence": null
+  },
+  {
+   "text": "денег.",
+   "startMs": 96395,
+   "endMs": 96820,
+   "timestampMs": 96395,
+   "confidence": null
+  },
+  {
+   "text": "А",
+   "startMs": 96955,
+   "endMs": 97035,
+   "timestampMs": 96955,
+   "confidence": null
+  },
+  {
+   "text": "пропуск",
+   "startMs": 97115,
+   "endMs": 97515,
+   "timestampMs": 97115,
+   "confidence": null
+  },
+  {
+   "text": "платежей",
+   "startMs": 97635,
+   "endMs": 98075,
+   "timestampMs": 97635,
+   "confidence": null
+  },
+  {
+   "text": "способен",
+   "startMs": 98155,
+   "endMs": 98555,
+   "timestampMs": 98155,
+   "confidence": null
+  },
+  {
+   "text": "привести",
+   "startMs": 98635,
+   "endMs": 99035,
+   "timestampMs": 98635,
+   "confidence": null
+  },
+  {
+   "text": "к",
+   "startMs": 99075,
+   "endMs": 99115,
+   "timestampMs": 99075,
+   "confidence": null
+  },
+  {
+   "text": "дополнительным",
+   "startMs": 99155,
+   "endMs": 99835,
+   "timestampMs": 99155,
+   "confidence": null
+  },
+  {
+   "text": "расходам.",
+   "startMs": 99915,
+   "endMs": 100430,
+   "timestampMs": 99915,
+   "confidence": null
+  },
+  {
+   "text": "Поэтому",
+   "startMs": 100585,
+   "endMs": 100985,
+   "timestampMs": 100585,
+   "confidence": null
+  },
+  {
+   "text": "перед",
+   "startMs": 101105,
+   "endMs": 101225,
+   "timestampMs": 101105,
+   "confidence": null
+  },
+  {
+   "text": "получением",
+   "startMs": 101265,
+   "endMs": 101785,
+   "timestampMs": 101265,
+   "confidence": null
+  },
+  {
+   "text": "кредита",
+   "startMs": 101865,
+   "endMs": 102345,
+   "timestampMs": 101865,
+   "confidence": null
+  },
+  {
+   "text": "полезно",
+   "startMs": 102505,
+   "endMs": 102825,
+   "timestampMs": 102505,
+   "confidence": null
+  },
+  {
+   "text": "оценить",
+   "startMs": 102985,
+   "endMs": 103305,
+   "timestampMs": 102985,
+   "confidence": null
+  },
+  {
+   "text": "не",
+   "startMs": 103385,
+   "endMs": 103465,
+   "timestampMs": 103385,
+   "confidence": null
+  },
+  {
+   "text": "только",
+   "startMs": 103505,
+   "endMs": 103785,
+   "timestampMs": 103505,
+   "confidence": null
+  },
+  {
+   "text": "ежемесячный",
+   "startMs": 103865,
+   "endMs": 104425,
+   "timestampMs": 103865,
+   "confidence": null
+  },
+  {
+   "text": "платёж,",
+   "startMs": 104505,
+   "endMs": 105145,
+   "timestampMs": 104505,
+   "confidence": null
+  },
+  {
+   "text": "но",
+   "startMs": 105225,
+   "endMs": 105305,
+   "timestampMs": 105225,
+   "confidence": null
+  },
+  {
+   "text": "и",
+   "startMs": 105385,
+   "endMs": 105465,
+   "timestampMs": 105385,
+   "confidence": null
+  },
+  {
+   "text": "полную",
+   "startMs": 105545,
+   "endMs": 105945,
+   "timestampMs": 105545,
+   "confidence": null
+  },
+  {
+   "text": "стоимость",
+   "startMs": 106065,
+   "endMs": 106505,
+   "timestampMs": 106065,
+   "confidence": null
+  },
+  {
+   "text": "займа.",
+   "startMs": 106545,
+   "endMs": 107055,
+   "timestampMs": 106545,
+   "confidence": null
+  },
+  {
+   "text": "Получается,",
+   "startMs": 107205,
+   "endMs": 107925,
+   "timestampMs": 107205,
+   "confidence": null
+  },
+  {
+   "text": "кредит",
+   "startMs": 108005,
+   "endMs": 108485,
+   "timestampMs": 108005,
+   "confidence": null
+  },
+  {
+   "text": "—",
+   "startMs": 108725,
+   "endMs": 108752,
+   "timestampMs": 108725,
+   "confidence": null
+  },
+  {
+   "text": "это",
+   "startMs": 108778,
+   "endMs": 108885,
+   "timestampMs": 108778,
+   "confidence": null
+  },
+  {
+   "text": "возможность",
+   "startMs": 108965,
+   "endMs": 109525,
+   "timestampMs": 108965,
+   "confidence": null
+  },
+  {
+   "text": "воспользоваться",
+   "startMs": 109578,
+   "endMs": 110165,
+   "timestampMs": 109578,
+   "confidence": null
+  },
+  {
+   "text": "деньгами",
+   "startMs": 110205,
+   "endMs": 110645,
+   "timestampMs": 110205,
+   "confidence": null
+  },
+  {
+   "text": "сегодня",
+   "startMs": 110725,
+   "endMs": 111205,
+   "timestampMs": 110725,
+   "confidence": null
+  },
+  {
+   "text": "в",
+   "startMs": 111445,
+   "endMs": 111525,
+   "timestampMs": 111445,
+   "confidence": null
+  },
+  {
+   "text": "обмен",
+   "startMs": 111605,
+   "endMs": 111845,
+   "timestampMs": 111605,
+   "confidence": null
+  },
+  {
+   "text": "на",
+   "startMs": 111885,
+   "endMs": 111925,
+   "timestampMs": 111885,
+   "confidence": null
+  },
+  {
+   "text": "обязательство",
+   "startMs": 112005,
+   "endMs": 112725,
+   "timestampMs": 112005,
+   "confidence": null
+  },
+  {
+   "text": "отдавать",
+   "startMs": 112805,
+   "endMs": 113285,
+   "timestampMs": 112805,
+   "confidence": null
+  },
+  {
+   "text": "часть",
+   "startMs": 113365,
+   "endMs": 113605,
+   "timestampMs": 113365,
+   "confidence": null
+  },
+  {
+   "text": "своих",
+   "startMs": 113645,
+   "endMs": 113925,
+   "timestampMs": 113645,
+   "confidence": null
+  },
+  {
+   "text": "доходов",
+   "startMs": 114005,
+   "endMs": 114405,
+   "timestampMs": 114005,
+   "confidence": null
+  },
+  {
+   "text": "завтра.",
+   "startMs": 114525,
+   "endMs": 114970,
+   "timestampMs": 114525,
+   "confidence": null
+  },
+  {
+   "text": "Земляне",
+   "startMs": 115185,
+   "endMs": 115665,
+   "timestampMs": 115185,
+   "confidence": null
+  },
+  {
+   "text": "научились",
+   "startMs": 115705,
+   "endMs": 116145,
+   "timestampMs": 115705,
+   "confidence": null
+  },
+  {
+   "text": "распоряжаться",
+   "startMs": 116225,
+   "endMs": 116785,
+   "timestampMs": 116225,
+   "confidence": null
+  },
+  {
+   "text": "деньгами,",
+   "startMs": 116865,
+   "endMs": 117505,
+   "timestampMs": 116865,
+   "confidence": null
+  },
+  {
+   "text": "которые",
+   "startMs": 117545,
+   "endMs": 117905,
+   "timestampMs": 117545,
+   "confidence": null
+  },
+  {
+   "text": "ещё",
+   "startMs": 118065,
+   "endMs": 118225,
+   "timestampMs": 118065,
+   "confidence": null
+  },
+  {
+   "text": "даже",
+   "startMs": 118305,
+   "endMs": 118545,
+   "timestampMs": 118305,
+   "confidence": null
+  },
+  {
+   "text": "не",
+   "startMs": 118625,
+   "endMs": 118705,
+   "timestampMs": 118625,
+   "confidence": null
+  },
+  {
+   "text": "заработали.",
+   "startMs": 118745,
+   "endMs": 119515,
+   "timestampMs": 118745,
+   "confidence": null
+  },
+  {
+   "text": "Удивительная",
+   "startMs": 119735,
+   "endMs": 120455,
+   "timestampMs": 119735,
+   "confidence": null
+  },
+  {
+   "text": "цивилизация.",
+   "startMs": 120535,
+   "endMs": 121550,
+   "timestampMs": 120535,
+   "confidence": null
+  },
+  {
+   "text": "Конец",
+   "startMs": 121785,
+   "endMs": 122185,
+   "timestampMs": 121785,
+   "confidence": null
+  },
+  {
+   "text": "наблюдения.",
+   "startMs": 122238,
+   "endMs": 122665,
+   "timestampMs": 122238,
+   "confidence": null
+  }
+ ],
+ "pages": [
+  {
+   "a": 0,
+   "b": 3,
+   "start": 105,
+   "end": 1025
+  },
+  {
+   "a": 3,
+   "b": 5,
+   "start": 1025,
+   "end": 1945
+  },
+  {
+   "a": 5,
+   "b": 7,
+   "start": 1945,
+   "end": 2865
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "start": 2865,
+   "end": 3465
+  },
+  {
+   "a": 10,
+   "b": 12,
+   "start": 3465,
+   "end": 3985
+  },
+  {
+   "a": 12,
+   "b": 15,
+   "start": 3985,
+   "end": 4935
+  },
+  {
+   "a": 15,
+   "b": 17,
+   "start": 4935,
+   "end": 5455
+  },
+  {
+   "a": 17,
+   "b": 20,
+   "start": 5455,
+   "end": 6335
+  },
+  {
+   "a": 20,
+   "b": 22,
+   "start": 6335,
+   "end": 7575
+  },
+  {
+   "a": 22,
+   "b": 25,
+   "start": 7575,
+   "end": 9185
+  },
+  {
+   "a": 25,
+   "b": 28,
+   "start": 9185,
+   "end": 10425
+  },
+  {
+   "a": 28,
+   "b": 30,
+   "start": 10425,
+   "end": 11385
+  },
+  {
+   "a": 30,
+   "b": 34,
+   "start": 11385,
+   "end": 12625
+  },
+  {
+   "a": 34,
+   "b": 39,
+   "start": 12625,
+   "end": 14355
+  },
+  {
+   "a": 39,
+   "b": 43,
+   "start": 14355,
+   "end": 16025
+  },
+  {
+   "a": 43,
+   "b": 47,
+   "start": 16025,
+   "end": 17785
+  },
+  {
+   "a": 47,
+   "b": 49,
+   "start": 17785,
+   "end": 18585
+  },
+  {
+   "a": 49,
+   "b": 51,
+   "start": 18585,
+   "end": 19805
+  },
+  {
+   "a": 51,
+   "b": 54,
+   "start": 19805,
+   "end": 20725
+  },
+  {
+   "a": 54,
+   "b": 57,
+   "start": 20725,
+   "end": 21725
+  },
+  {
+   "a": 57,
+   "b": 62,
+   "start": 21725,
+   "end": 23545
+  },
+  {
+   "a": 62,
+   "b": 66,
+   "start": 23545,
+   "end": 24825
+  },
+  {
+   "a": 66,
+   "b": 69,
+   "start": 24825,
+   "end": 26185
+  },
+  {
+   "a": 69,
+   "b": 71,
+   "start": 26185,
+   "end": 27198
+  },
+  {
+   "a": 71,
+   "b": 74,
+   "start": 27198,
+   "end": 29075
+  },
+  {
+   "a": 74,
+   "b": 78,
+   "start": 29075,
+   "end": 29955
+  },
+  {
+   "a": 78,
+   "b": 82,
+   "start": 29955,
+   "end": 31675
+  },
+  {
+   "a": 82,
+   "b": 85,
+   "start": 31675,
+   "end": 33005
+  },
+  {
+   "a": 85,
+   "b": 88,
+   "start": 33005,
+   "end": 34045
+  },
+  {
+   "a": 88,
+   "b": 91,
+   "start": 34045,
+   "end": 34945
+  },
+  {
+   "a": 91,
+   "b": 93,
+   "start": 34945,
+   "end": 35785
+  },
+  {
+   "a": 93,
+   "b": 96,
+   "start": 35785,
+   "end": 37225
+  },
+  {
+   "a": 96,
+   "b": 100,
+   "start": 37225,
+   "end": 38775
+  },
+  {
+   "a": 100,
+   "b": 102,
+   "start": 38775,
+   "end": 39815
+  },
+  {
+   "a": 102,
+   "b": 104,
+   "start": 39815,
+   "end": 41045
+  },
+  {
+   "a": 104,
+   "b": 107,
+   "start": 41045,
+   "end": 42795
+  },
+  {
+   "a": 107,
+   "b": 110,
+   "start": 42795,
+   "end": 44595
+  },
+  {
+   "a": 110,
+   "b": 112,
+   "start": 44595,
+   "end": 45275
+  },
+  {
+   "a": 112,
+   "b": 114,
+   "start": 45275,
+   "end": 46435
+  },
+  {
+   "a": 114,
+   "b": 117,
+   "start": 46435,
+   "end": 47195
+  },
+  {
+   "a": 117,
+   "b": 119,
+   "start": 47195,
+   "end": 47995
+  },
+  {
+   "a": 119,
+   "b": 122,
+   "start": 47995,
+   "end": 49395
+  },
+  {
+   "a": 122,
+   "b": 125,
+   "start": 49395,
+   "end": 50915
+  },
+  {
+   "a": 125,
+   "b": 129,
+   "start": 50915,
+   "end": 51922
+  },
+  {
+   "a": 129,
+   "b": 131,
+   "start": 51922,
+   "end": 52535
+  },
+  {
+   "a": 131,
+   "b": 133,
+   "start": 52535,
+   "end": 53815
+  },
+  {
+   "a": 133,
+   "b": 135,
+   "start": 53815,
+   "end": 54855
+  },
+  {
+   "a": 135,
+   "b": 137,
+   "start": 54855,
+   "end": 56345
+  },
+  {
+   "a": 137,
+   "b": 140,
+   "start": 56345,
+   "end": 57585
+  },
+  {
+   "a": 140,
+   "b": 143,
+   "start": 57585,
+   "end": 58425
+  },
+  {
+   "a": 143,
+   "b": 146,
+   "start": 58425,
+   "end": 59665
+  },
+  {
+   "a": 146,
+   "b": 148,
+   "start": 59665,
+   "end": 60485
+  },
+  {
+   "a": 148,
+   "b": 152,
+   "start": 60485,
+   "end": 61725
+  },
+  {
+   "a": 152,
+   "b": 154,
+   "start": 61725,
+   "end": 63045
+  },
+  {
+   "a": 154,
+   "b": 156,
+   "start": 63045,
+   "end": 63925
+  },
+  {
+   "a": 156,
+   "b": 159,
+   "start": 63925,
+   "end": 65205
+  },
+  {
+   "a": 159,
+   "b": 162,
+   "start": 65205,
+   "end": 66325
+  },
+  {
+   "a": 162,
+   "b": 164,
+   "start": 66325,
+   "end": 67045
+  },
+  {
+   "a": 164,
+   "b": 167,
+   "start": 67045,
+   "end": 68345
+  },
+  {
+   "a": 167,
+   "b": 170,
+   "start": 68345,
+   "end": 70385
+  },
+  {
+   "a": 170,
+   "b": 173,
+   "start": 70385,
+   "end": 71745
+  },
+  {
+   "a": 173,
+   "b": 175,
+   "start": 71745,
+   "end": 73025
+  },
+  {
+   "a": 175,
+   "b": 177,
+   "start": 73025,
+   "end": 73905
+  },
+  {
+   "a": 177,
+   "b": 179,
+   "start": 73905,
+   "end": 74975
+  },
+  {
+   "a": 179,
+   "b": 182,
+   "start": 74975,
+   "end": 76175
+  },
+  {
+   "a": 182,
+   "b": 184,
+   "start": 76175,
+   "end": 76695
+  },
+  {
+   "a": 184,
+   "b": 186,
+   "start": 76695,
+   "end": 77915
+  },
+  {
+   "a": 186,
+   "b": 188,
+   "start": 77915,
+   "end": 78635
+  },
+  {
+   "a": 188,
+   "b": 190,
+   "start": 78635,
+   "end": 79915
+  },
+  {
+   "a": 190,
+   "b": 192,
+   "start": 79915,
+   "end": 81195
+  },
+  {
+   "a": 192,
+   "b": 194,
+   "start": 81195,
+   "end": 81835
+  },
+  {
+   "a": 194,
+   "b": 196,
+   "start": 81835,
+   "end": 82955
+  },
+  {
+   "a": 196,
+   "b": 199,
+   "start": 82955,
+   "end": 84155
+  },
+  {
+   "a": 199,
+   "b": 202,
+   "start": 84155,
+   "end": 85575
+  },
+  {
+   "a": 202,
+   "b": 206,
+   "start": 85575,
+   "end": 87345
+  },
+  {
+   "a": 206,
+   "b": 209,
+   "start": 87345,
+   "end": 88625
+  },
+  {
+   "a": 209,
+   "b": 211,
+   "start": 88625,
+   "end": 89665
+  },
+  {
+   "a": 211,
+   "b": 213,
+   "start": 89665,
+   "end": 90845
+  },
+  {
+   "a": 213,
+   "b": 217,
+   "start": 90845,
+   "end": 92555
+  },
+  {
+   "a": 217,
+   "b": 220,
+   "start": 92555,
+   "end": 93915
+  },
+  {
+   "a": 220,
+   "b": 222,
+   "start": 93915,
+   "end": 94555
+  },
+  {
+   "a": 222,
+   "b": 224,
+   "start": 94555,
+   "end": 95195
+  },
+  {
+   "a": 224,
+   "b": 228,
+   "start": 95195,
+   "end": 96955
+  },
+  {
+   "a": 228,
+   "b": 231,
+   "start": 96955,
+   "end": 98155
+  },
+  {
+   "a": 231,
+   "b": 233,
+   "start": 98155,
+   "end": 99075
+  },
+  {
+   "a": 233,
+   "b": 236,
+   "start": 99075,
+   "end": 100585
+  },
+  {
+   "a": 236,
+   "b": 238,
+   "start": 100585,
+   "end": 101265
+  },
+  {
+   "a": 238,
+   "b": 240,
+   "start": 101265,
+   "end": 102505
+  },
+  {
+   "a": 240,
+   "b": 242,
+   "start": 102505,
+   "end": 103385
+  },
+  {
+   "a": 242,
+   "b": 244,
+   "start": 103385,
+   "end": 103865
+  },
+  {
+   "a": 244,
+   "b": 246,
+   "start": 103865,
+   "end": 105225
+  },
+  {
+   "a": 246,
+   "b": 251,
+   "start": 105225,
+   "end": 107205
+  },
+  {
+   "a": 251,
+   "b": 254,
+   "start": 107205,
+   "end": 108778
+  },
+  {
+   "a": 254,
+   "b": 256,
+   "start": 108778,
+   "end": 109578
+  },
+  {
+   "a": 256,
+   "b": 258,
+   "start": 109578,
+   "end": 110725
+  },
+  {
+   "a": 258,
+   "b": 261,
+   "start": 110725,
+   "end": 111885
+  },
+  {
+   "a": 261,
+   "b": 263,
+   "start": 111885,
+   "end": 112805
+  },
+  {
+   "a": 263,
+   "b": 266,
+   "start": 112805,
+   "end": 114005
+  },
+  {
+   "a": 266,
+   "b": 268,
+   "start": 114005,
+   "end": 115185
+  },
+  {
+   "a": 268,
+   "b": 270,
+   "start": 115185,
+   "end": 116225
+  },
+  {
+   "a": 270,
+   "b": 272,
+   "start": 116225,
+   "end": 117545
+  },
+  {
+   "a": 272,
+   "b": 275,
+   "start": 117545,
+   "end": 118625
+  },
+  {
+   "a": 275,
+   "b": 277,
+   "start": 118625,
+   "end": 119735
+  },
+  {
+   "a": 277,
+   "b": 279,
+   "start": 119735,
+   "end": 121785
+  },
+  {
+   "a": 279,
+   "b": 281,
+   "start": 121785,
+   "end": 123025
+  }
+ ]
+}

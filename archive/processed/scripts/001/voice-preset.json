@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "model": "eleven_v4",
+  "language": "ru",
+  "voice": "Dmitri - Deep and Measured",
+  "voice_id": "1kJq5TttIwshdF3yCqgN",
+  "take": 2,
+  "sourceDuration": 129.92,
+  "dsp": "tools/voice.cjs",
+  "referenceHz": 104,
+  "pitchFlatten": 0.77,
+  "license": "Generated using ElevenLabs Free. Internal preview. Check publication and monetisation rights before use."
+}

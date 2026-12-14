@@ -1,0 +1,1688 @@
+[
+ {
+  "text": "У",
+  "type": "word",
+  "start": 0,
+  "end": 0.08
+ },
+ {
+  "text": "землян",
+  "type": "word",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "text": "принято",
+  "type": "word",
+  "start": 0.56,
+  "end": 0.88
+ },
+ {
+  "text": "покупать",
+  "type": "word",
+  "start": 0.92,
+  "end": 1.36
+ },
+ {
+  "text": "вещи",
+  "type": "word",
+  "start": 1.52,
+  "end": 1.76
+ },
+ {
+  "text": "даже",
+  "type": "word",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "text": "тогда,",
+  "type": "word",
+  "start": 2.16,
+  "end": 2.72
+ },
+ {
+  "text": "когда",
+  "type": "word",
+  "start": 2.76,
+  "end": 2.96
+ },
+ {
+  "text": "у",
+  "type": "word",
+  "start": 3,
+  "end": 3.04
+ },
+ {
+  "text": "них",
+  "type": "word",
+  "start": 3.12,
+  "end": 3.28
+ },
+ {
+  "text": "ещё",
+  "type": "word",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "text": "нет",
+  "type": "word",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 3.88,
+  "end": 3.92
+ },
+ {
+  "text": "них",
+  "type": "word",
+  "start": 4,
+  "end": 4.16
+ },
+ {
+  "text": "денег.",
+  "type": "word",
+  "start": 4.28,
+  "end": 4.8
+ },
+ {
+  "text": "Для",
+  "type": "word",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "text": "этого",
+  "type": "word",
+  "start": 5.28,
+  "end": 5.52
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 5.56,
+  "end": 5.6
+ },
+ {
+  "text": "планете",
+  "type": "word",
+  "start": 5.68,
+  "end": 6
+ },
+ {
+  "text": "Земля",
+  "type": "word",
+  "start": 6.08,
+  "end": 6.4
+ },
+ {
+  "text": "существуют",
+  "type": "word",
+  "start": 6.44,
+  "end": 6.96
+ },
+ {
+  "text": "специальные",
+  "type": "word",
+  "start": 7.04,
+  "end": 7.6
+ },
+ {
+  "text": "учреждения",
+  "type": "word",
+  "start": 7.68,
+  "end": 8.4
+ },
+ {
+  "text": "—",
+  "type": "word",
+  "start": 8.72,
+  "end": 8.76
+ },
+ {
+  "text": "банки.",
+  "type": "word",
+  "start": 8.8,
+  "end": 9.48
+ },
+ {
+  "text": "Они",
+  "type": "word",
+  "start": 9.68,
+  "end": 9.84
+ },
+ {
+  "text": "помогают",
+  "type": "word",
+  "start": 9.92,
+  "end": 10.32
+ },
+ {
+  "text": "землянам",
+  "type": "word",
+  "start": 10.4,
+  "end": 10.8
+ },
+ {
+  "text": "хранить",
+  "type": "word",
+  "start": 10.92,
+  "end": 11.2
+ },
+ {
+  "text": "деньги,",
+  "type": "word",
+  "start": 11.28,
+  "end": 11.84
+ },
+ {
+  "text": "переводить",
+  "type": "word",
+  "start": 11.88,
+  "end": 12.24
+ },
+ {
+  "text": "их",
+  "type": "word",
+  "start": 12.32,
+  "end": 12.4
+ },
+ {
+  "text": "друг",
+  "type": "word",
+  "start": 12.44,
+  "end": 12.56
+ },
+ {
+  "text": "другу",
+  "type": "word",
+  "start": 12.64,
+  "end": 12.96
+ },
+ {
+  "text": "и",
+  "type": "word",
+  "start": 13.12,
+  "end": 13.2
+ },
+ {
+  "text": "получать",
+  "type": "word",
+  "start": 13.24,
+  "end": 13.68
+ },
+ {
+  "text": "средства",
+  "type": "word",
+  "start": 13.72,
+  "end": 14.16
+ },
+ {
+  "text": "в",
+  "type": "word",
+  "start": 14.187,
+  "end": 14.213
+ },
+ {
+  "text": "долг.",
+  "type": "word",
+  "start": 14.24,
+  "end": 14.8
+ },
+ {
+  "text": "Но",
+  "type": "word",
+  "start": 15.04,
+  "end": 15.28
+ },
+ {
+  "text": "как",
+  "type": "word",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "text": "это",
+  "type": "word",
+  "start": 15.68,
+  "end": 15.76
+ },
+ {
+  "text": "работает?",
+  "type": "word",
+  "start": 15.84,
+  "end": 16.68
+ },
+ {
+  "text": "Представим,",
+  "type": "word",
+  "start": 16.96,
+  "end": 17.48
+ },
+ {
+  "text": "что",
+  "type": "word",
+  "start": 17.52,
+  "end": 17.6
+ },
+ {
+  "text": "землянин",
+  "type": "word",
+  "start": 17.68,
+  "end": 18.16
+ },
+ {
+  "text": "накопил",
+  "type": "word",
+  "start": 18.24,
+  "end": 18.64
+ },
+ {
+  "text": "сто",
+  "type": "word",
+  "start": 18.72,
+  "end": 18.96
+ },
+ {
+  "text": "тысяч",
+  "type": "word",
+  "start": 19.12,
+  "end": 19.44
+ },
+ {
+  "text": "денежных",
+  "type": "word",
+  "start": 19.52,
+  "end": 19.92
+ },
+ {
+  "text": "единиц.",
+  "type": "word",
+  "start": 20,
+  "end": 20.68
+ },
+ {
+  "text": "Вместо",
+  "type": "word",
+  "start": 20.88,
+  "end": 21.16
+ },
+ {
+  "text": "того",
+  "type": "word",
+  "start": 21.2,
+  "end": 21.36
+ },
+ {
+  "text": "чтобы",
+  "type": "word",
+  "start": 21.44,
+  "end": 21.68
+ },
+ {
+  "text": "хранить",
+  "type": "word",
+  "start": 21.8,
+  "end": 22
+ },
+ {
+  "text": "их",
+  "type": "word",
+  "start": 22.08,
+  "end": 22.16
+ },
+ {
+  "text": "дома,",
+  "type": "word",
+  "start": 22.24,
+  "end": 22.72
+ },
+ {
+  "text": "он",
+  "type": "word",
+  "start": 22.8,
+  "end": 22.88
+ },
+ {
+  "text": "размещает",
+  "type": "word",
+  "start": 22.96,
+  "end": 23.44
+ },
+ {
+  "text": "деньги",
+  "type": "word",
+  "start": 23.52,
+  "end": 23.8
+ },
+ {
+  "text": "в",
+  "type": "word",
+  "start": 23.84,
+  "end": 23.92
+ },
+ {
+  "text": "банке.",
+  "type": "word",
+  "start": 24.04,
+  "end": 24.4
+ },
+ {
+  "text": "За",
+  "type": "word",
+  "start": 24.8,
+  "end": 24.96
+ },
+ {
+  "text": "это",
+  "type": "word",
+  "start": 25.04,
+  "end": 25.28
+ },
+ {
+  "text": "банк",
+  "type": "word",
+  "start": 25.44,
+  "end": 25.68
+ },
+ {
+  "text": "может",
+  "type": "word",
+  "start": 25.76,
+  "end": 26
+ },
+ {
+  "text": "начислять",
+  "type": "word",
+  "start": 26.08,
+  "end": 26.48
+ },
+ {
+  "text": "ему",
+  "type": "word",
+  "start": 26.56,
+  "end": 26.68
+ },
+ {
+  "text": "проценты.",
+  "type": "word",
+  "start": 26.72,
+  "end": 27.48
+ },
+ {
+  "text": "Земляне",
+  "type": "word",
+  "start": 27.68,
+  "end": 28.16
+ },
+ {
+  "text": "называют",
+  "type": "word",
+  "start": 28.213,
+  "end": 28.64
+ },
+ {
+  "text": "такую",
+  "type": "word",
+  "start": 28.693,
+  "end": 28.96
+ },
+ {
+  "text": "услугу",
+  "type": "word",
+  "start": 29.04,
+  "end": 29.52
+ },
+ {
+  "text": "вкладом.",
+  "type": "word",
+  "start": 29.68,
+  "end": 30.6
+ },
+ {
+  "text": "В",
+  "type": "word",
+  "start": 30.88,
+  "end": 30.96
+ },
+ {
+  "text": "это",
+  "type": "word",
+  "start": 31,
+  "end": 31.12
+ },
+ {
+  "text": "же",
+  "type": "word",
+  "start": 31.16,
+  "end": 31.2
+ },
+ {
+  "text": "время",
+  "type": "word",
+  "start": 31.28,
+  "end": 31.6
+ },
+ {
+  "text": "другому",
+  "type": "word",
+  "start": 31.76,
+  "end": 32.16
+ },
+ {
+  "text": "землянину",
+  "type": "word",
+  "start": 32.24,
+  "end": 32.72
+ },
+ {
+  "text": "нужны",
+  "type": "word",
+  "start": 32.8,
+  "end": 33.12
+ },
+ {
+  "text": "деньги",
+  "type": "word",
+  "start": 33.16,
+  "end": 33.44
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 33.48,
+  "end": 33.52
+ },
+ {
+  "text": "покупку",
+  "type": "word",
+  "start": 33.6,
+  "end": 33.96
+ },
+ {
+  "text": "жилища.",
+  "type": "word",
+  "start": 34,
+  "end": 34.72
+ },
+ {
+  "text": "Но",
+  "type": "word",
+  "start": 34.88,
+  "end": 35.04
+ },
+ {
+  "text": "нужной",
+  "type": "word",
+  "start": 35.12,
+  "end": 35.44
+ },
+ {
+  "text": "суммы",
+  "type": "word",
+  "start": 35.52,
+  "end": 35.84
+ },
+ {
+  "text": "у",
+  "type": "word",
+  "start": 35.92,
+  "end": 35.96
+ },
+ {
+  "text": "него",
+  "type": "word",
+  "start": 36,
+  "end": 36.16
+ },
+ {
+  "text": "нет.",
+  "type": "word",
+  "start": 36.24,
+  "end": 36.56
+ },
+ {
+  "text": "Банк",
+  "type": "word",
+  "start": 37.04,
+  "end": 37.36
+ },
+ {
+  "text": "предлагает",
+  "type": "word",
+  "start": 37.413,
+  "end": 37.84
+ },
+ {
+  "text": "получить",
+  "type": "word",
+  "start": 37.88,
+  "end": 38.24
+ },
+ {
+  "text": "деньги",
+  "type": "word",
+  "start": 38.32,
+  "end": 38.56
+ },
+ {
+  "text": "сейчас,",
+  "type": "word",
+  "start": 38.64,
+  "end": 39.28
+ },
+ {
+  "text": "а",
+  "type": "word",
+  "start": 39.32,
+  "end": 39.36
+ },
+ {
+  "text": "вернуть",
+  "type": "word",
+  "start": 39.48,
+  "end": 39.76
+ },
+ {
+  "text": "их",
+  "type": "word",
+  "start": 39.84,
+  "end": 39.92
+ },
+ {
+  "text": "постепенно.",
+  "type": "word",
+  "start": 39.96,
+  "end": 40.84
+ },
+ {
+  "text": "Земляне",
+  "type": "word",
+  "start": 41.04,
+  "end": 41.52
+ },
+ {
+  "text": "называют",
+  "type": "word",
+  "start": 41.56,
+  "end": 42
+ },
+ {
+  "text": "это",
+  "type": "word",
+  "start": 42.08,
+  "end": 42.32
+ },
+ {
+  "text": "кредитом.",
+  "type": "word",
+  "start": 42.48,
+  "end": 43.28
+ },
+ {
+  "text": "Разумеется,",
+  "type": "word",
+  "start": 43.44,
+  "end": 44.16
+ },
+ {
+  "text": "не",
+  "type": "word",
+  "start": 44.24,
+  "end": 44.32
+ },
+ {
+  "text": "бесплатно.",
+  "type": "word",
+  "start": 44.36,
+  "end": 44.96
+ },
+ {
+  "text": "Допустим,",
+  "type": "word",
+  "start": 45.52,
+  "end": 46.16
+ },
+ {
+  "text": "землянин",
+  "type": "word",
+  "start": 46.24,
+  "end": 46.64
+ },
+ {
+  "text": "получает",
+  "type": "word",
+  "start": 46.68,
+  "end": 47.2
+ },
+ {
+  "text": "сто",
+  "type": "word",
+  "start": 47.32,
+  "end": 47.44
+ },
+ {
+  "text": "тысяч",
+  "type": "word",
+  "start": 47.6,
+  "end": 47.84
+ },
+ {
+  "text": "денежных",
+  "type": "word",
+  "start": 48,
+  "end": 48.4
+ },
+ {
+  "text": "единиц,",
+  "type": "word",
+  "start": 48.56,
+  "end": 49.12
+ },
+ {
+  "text": "а",
+  "type": "word",
+  "start": 49.16,
+  "end": 49.2
+ },
+ {
+  "text": "по",
+  "type": "word",
+  "start": 49.24,
+  "end": 49.28
+ },
+ {
+  "text": "договору",
+  "type": "word",
+  "start": 49.32,
+  "end": 49.84
+ },
+ {
+  "text": "должен",
+  "type": "word",
+  "start": 49.92,
+  "end": 50.16
+ },
+ {
+  "text": "вернуть",
+  "type": "word",
+  "start": 50.24,
+  "end": 50.56
+ },
+ {
+  "text": "сто",
+  "type": "word",
+  "start": 50.72,
+  "end": 50.88
+ },
+ {
+  "text": "двадцать",
+  "type": "word",
+  "start": 50.96,
+  "end": 51.387
+ },
+ {
+  "text": "тысяч.",
+  "type": "word",
+  "start": 51.44,
+  "end": 52.08
+ },
+ {
+  "text": "Дополнительные",
+  "type": "word",
+  "start": 52.32,
+  "end": 52.96
+ },
+ {
+  "text": "двадцать",
+  "type": "word",
+  "start": 53.04,
+  "end": 53.36
+ },
+ {
+  "text": "тысяч",
+  "type": "word",
+  "start": 53.52,
+  "end": 53.76
+ },
+ {
+  "text": "в",
+  "type": "word",
+  "start": 53.84,
+  "end": 53.88
+ },
+ {
+  "text": "нашем",
+  "type": "word",
+  "start": 53.92,
+  "end": 54.08
+ },
+ {
+  "text": "примере",
+  "type": "word",
+  "start": 54.16,
+  "end": 54.56
+ },
+ {
+  "text": "—",
+  "type": "word",
+  "start": 54.8,
+  "end": 54.853
+ },
+ {
+  "text": "плата",
+  "type": "word",
+  "start": 54.907,
+  "end": 55.2
+ },
+ {
+  "text": "за",
+  "type": "word",
+  "start": 55.36,
+  "end": 55.44
+ },
+ {
+  "text": "пользование",
+  "type": "word",
+  "start": 55.52,
+  "end": 56.08
+ },
+ {
+  "text": "деньгами.",
+  "type": "word",
+  "start": 56.12,
+  "end": 56.84
+ },
+ {
+  "text": "Земляне",
+  "type": "word",
+  "start": 57.04,
+  "end": 57.52
+ },
+ {
+  "text": "называют",
+  "type": "word",
+  "start": 57.56,
+  "end": 58
+ },
+ {
+  "text": "её",
+  "type": "word",
+  "start": 58.08,
+  "end": 58.32
+ },
+ {
+  "text": "процентами.",
+  "type": "word",
+  "start": 58.48,
+  "end": 59.52
+ },
+ {
+  "text": "Банк",
+  "type": "word",
+  "start": 59.84,
+  "end": 60.16
+ },
+ {
+  "text": "может",
+  "type": "word",
+  "start": 60.24,
+  "end": 60.4
+ },
+ {
+  "text": "зарабатывать",
+  "type": "word",
+  "start": 60.48,
+  "end": 61.04
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 61.08,
+  "end": 61.12
+ },
+ {
+  "text": "разнице",
+  "type": "word",
+  "start": 61.2,
+  "end": 61.6
+ },
+ {
+  "text": "между",
+  "type": "word",
+  "start": 61.68,
+  "end": 61.84
+ },
+ {
+  "text": "процентами",
+  "type": "word",
+  "start": 61.92,
+  "end": 62.48
+ },
+ {
+  "text": "по",
+  "type": "word",
+  "start": 62.52,
+  "end": 62.56
+ },
+ {
+  "text": "кредитам",
+  "type": "word",
+  "start": 62.64,
+  "end": 63.12
+ },
+ {
+  "text": "и",
+  "type": "word",
+  "start": 63.16,
+  "end": 63.2
+ },
+ {
+  "text": "вкладам,",
+  "type": "word",
+  "start": 63.28,
+  "end": 64
+ },
+ {
+  "text": "а",
+  "type": "word",
+  "start": 64.04,
+  "end": 64.08
+ },
+ {
+  "text": "также",
+  "type": "word",
+  "start": 64.16,
+  "end": 64.48
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 64.56,
+  "end": 64.64
+ },
+ {
+  "text": "различных",
+  "type": "word",
+  "start": 64.72,
+  "end": 65.2
+ },
+ {
+  "text": "финансовых",
+  "type": "word",
+  "start": 65.28,
+  "end": 65.76
+ },
+ {
+  "text": "услугах.",
+  "type": "word",
+  "start": 65.8,
+  "end": 66.6
+ },
+ {
+  "text": "Любопытно,",
+  "type": "word",
+  "start": 66.88,
+  "end": 67.52
+ },
+ {
+  "text": "что",
+  "type": "word",
+  "start": 67.6,
+  "end": 67.68
+ },
+ {
+  "text": "при",
+  "type": "word",
+  "start": 67.76,
+  "end": 67.92
+ },
+ {
+  "text": "выдаче",
+  "type": "word",
+  "start": 67.96,
+  "end": 68.24
+ },
+ {
+  "text": "кредита",
+  "type": "word",
+  "start": 68.32,
+  "end": 68.8
+ },
+ {
+  "text": "банк",
+  "type": "word",
+  "start": 69.04,
+  "end": 69.28
+ },
+ {
+  "text": "может",
+  "type": "word",
+  "start": 69.36,
+  "end": 69.52
+ },
+ {
+  "text": "создавать",
+  "type": "word",
+  "start": 69.6,
+  "end": 70.08
+ },
+ {
+  "text": "новые",
+  "type": "word",
+  "start": 70.16,
+  "end": 70.48
+ },
+ {
+  "text": "деньги",
+  "type": "word",
+  "start": 70.56,
+  "end": 70.84
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 70.88,
+  "end": 70.96
+ },
+ {
+  "text": "банковском",
+  "type": "word",
+  "start": 71.04,
+  "end": 71.52
+ },
+ {
+  "text": "счёте.",
+  "type": "word",
+  "start": 71.6,
+  "end": 72.2
+ },
+ {
+  "text": "Одновременно",
+  "type": "word",
+  "start": 72.4,
+  "end": 73.12
+ },
+ {
+  "text": "возникает",
+  "type": "word",
+  "start": 73.2,
+  "end": 73.68
+ },
+ {
+  "text": "долг.",
+  "type": "word",
+  "start": 73.84,
+  "end": 74.24
+ },
+ {
+  "text": "Этот",
+  "type": "word",
+  "start": 74.64,
+  "end": 74.88
+ },
+ {
+  "text": "процесс",
+  "type": "word",
+  "start": 74.96,
+  "end": 75.36
+ },
+ {
+  "text": "ограничен",
+  "type": "word",
+  "start": 75.44,
+  "end": 75.92
+ },
+ {
+  "text": "финансовыми",
+  "type": "word",
+  "start": 76,
+  "end": 76.56
+ },
+ {
+  "text": "правилами",
+  "type": "word",
+  "start": 76.64,
+  "end": 77.12
+ },
+ {
+  "text": "и",
+  "type": "word",
+  "start": 77.28,
+  "end": 77.32
+ },
+ {
+  "text": "возможностями",
+  "type": "word",
+  "start": 77.36,
+  "end": 78.08
+ },
+ {
+  "text": "самого",
+  "type": "word",
+  "start": 78.16,
+  "end": 78.48
+ },
+ {
+  "text": "банка.",
+  "type": "word",
+  "start": 78.56,
+  "end": 79.28
+ },
+ {
+  "text": "Для",
+  "type": "word",
+  "start": 79.6,
+  "end": 79.76
+ },
+ {
+  "text": "землян",
+  "type": "word",
+  "start": 79.84,
+  "end": 80.24
+ },
+ {
+  "text": "кредит",
+  "type": "word",
+  "start": 80.4,
+  "end": 80.72
+ },
+ {
+  "text": "может",
+  "type": "word",
+  "start": 80.8,
+  "end": 80.96
+ },
+ {
+  "text": "быть",
+  "type": "word",
+  "start": 81.04,
+  "end": 81.2
+ },
+ {
+  "text": "полезным",
+  "type": "word",
+  "start": 81.32,
+  "end": 81.68
+ },
+ {
+  "text": "инструментом.",
+  "type": "word",
+  "start": 81.76,
+  "end": 82.56
+ },
+ {
+  "text": "Он",
+  "type": "word",
+  "start": 82.72,
+  "end": 82.88
+ },
+ {
+  "text": "позволяет",
+  "type": "word",
+  "start": 82.96,
+  "end": 83.36
+ },
+ {
+  "text": "приобрести",
+  "type": "word",
+  "start": 83.44,
+  "end": 83.92
+ },
+ {
+  "text": "жилище,",
+  "type": "word",
+  "start": 84,
+  "end": 84.64
+ },
+ {
+  "text": "открыть",
+  "type": "word",
+  "start": 84.72,
+  "end": 84.96
+ },
+ {
+  "text": "предприятие",
+  "type": "word",
+  "start": 85.04,
+  "end": 85.76
+ },
+ {
+  "text": "или",
+  "type": "word",
+  "start": 86,
+  "end": 86.16
+ },
+ {
+  "text": "оплатить",
+  "type": "word",
+  "start": 86.24,
+  "end": 86.56
+ },
+ {
+  "text": "необходимую",
+  "type": "word",
+  "start": 86.64,
+  "end": 87.2
+ },
+ {
+  "text": "покупку",
+  "type": "word",
+  "start": 87.28,
+  "end": 87.68
+ },
+ {
+  "text": "раньше,",
+  "type": "word",
+  "start": 87.76,
+  "end": 88.2
+ },
+ {
+  "text": "чем",
+  "type": "word",
+  "start": 88.24,
+  "end": 88.32
+ },
+ {
+  "text": "получится",
+  "type": "word",
+  "start": 88.4,
+  "end": 88.88
+ },
+ {
+  "text": "накопить",
+  "type": "word",
+  "start": 88.96,
+  "end": 89.28
+ },
+ {
+  "text": "нужную",
+  "type": "word",
+  "start": 89.36,
+  "end": 89.68
+ },
+ {
+  "text": "сумму.",
+  "type": "word",
+  "start": 89.84,
+  "end": 90.4
+ },
+ {
+  "text": "Но",
+  "type": "word",
+  "start": 90.64,
+  "end": 90.8
+ },
+ {
+  "text": "есть",
+  "type": "word",
+  "start": 90.88,
+  "end": 91.12
+ },
+ {
+  "text": "одна",
+  "type": "word",
+  "start": 91.2,
+  "end": 91.44
+ },
+ {
+  "text": "особенность.",
+  "type": "word",
+  "start": 91.6,
+  "end": 92.36
+ },
+ {
+  "text": "Каждый",
+  "type": "word",
+  "start": 92.56,
+  "end": 92.96
+ },
+ {
+  "text": "новый",
+  "type": "word",
+  "start": 93.04,
+  "end": 93.24
+ },
+ {
+  "text": "кредит",
+  "type": "word",
+  "start": 93.28,
+  "end": 93.76
+ },
+ {
+  "text": "забирает",
+  "type": "word",
+  "start": 93.84,
+  "end": 94.4
+ },
+ {
+  "text": "часть",
+  "type": "word",
+  "start": 94.48,
+  "end": 94.8
+ },
+ {
+  "text": "будущих",
+  "type": "word",
+  "start": 94.88,
+  "end": 95.2
+ },
+ {
+  "text": "доходов.",
+  "type": "word",
+  "start": 95.28,
+  "end": 96.08
+ },
+ {
+  "text": "Если",
+  "type": "word",
+  "start": 96.32,
+  "end": 96.56
+ },
+ {
+  "text": "долгов",
+  "type": "word",
+  "start": 96.64,
+  "end": 96.96
+ },
+ {
+  "text": "слишком",
+  "type": "word",
+  "start": 97.04,
+  "end": 97.36
+ },
+ {
+  "text": "много,",
+  "type": "word",
+  "start": 97.4,
+  "end": 98
+ },
+ {
+  "text": "после",
+  "type": "word",
+  "start": 98.08,
+  "end": 98.32
+ },
+ {
+  "text": "очередной",
+  "type": "word",
+  "start": 98.4,
+  "end": 98.8
+ },
+ {
+  "text": "зарплаты",
+  "type": "word",
+  "start": 98.88,
+  "end": 99.36
+ },
+ {
+  "text": "у",
+  "type": "word",
+  "start": 99.44,
+  "end": 99.48
+ },
+ {
+  "text": "землянина",
+  "type": "word",
+  "start": 99.52,
+  "end": 100
+ },
+ {
+  "text": "может",
+  "type": "word",
+  "start": 100.08,
+  "end": 100.32
+ },
+ {
+  "text": "почти",
+  "type": "word",
+  "start": 100.44,
+  "end": 100.64
+ },
+ {
+  "text": "не",
+  "type": "word",
+  "start": 100.72,
+  "end": 100.8
+ },
+ {
+  "text": "остаться",
+  "type": "word",
+  "start": 100.92,
+  "end": 101.28
+ },
+ {
+  "text": "свободных",
+  "type": "word",
+  "start": 101.32,
+  "end": 101.84
+ },
+ {
+  "text": "денег.",
+  "type": "word",
+  "start": 101.92,
+  "end": 102.44
+ },
+ {
+  "text": "А",
+  "type": "word",
+  "start": 102.64,
+  "end": 102.72
+ },
+ {
+  "text": "пропуск",
+  "type": "word",
+  "start": 102.8,
+  "end": 103.2
+ },
+ {
+  "text": "платежей",
+  "type": "word",
+  "start": 103.32,
+  "end": 103.76
+ },
+ {
+  "text": "способен",
+  "type": "word",
+  "start": 103.84,
+  "end": 104.24
+ },
+ {
+  "text": "привести",
+  "type": "word",
+  "start": 104.32,
+  "end": 104.72
+ },
+ {
+  "text": "к",
+  "type": "word",
+  "start": 104.76,
+  "end": 104.8
+ },
+ {
+  "text": "дополнительным",
+  "type": "word",
+  "start": 104.84,
+  "end": 105.52
+ },
+ {
+  "text": "расходам.",
+  "type": "word",
+  "start": 105.6,
+  "end": 106.32
+ },
+ {
+  "text": "Поэтому",
+  "type": "word",
+  "start": 106.56,
+  "end": 106.96
+ },
+ {
+  "text": "перед",
+  "type": "word",
+  "start": 107.08,
+  "end": 107.2
+ },
+ {
+  "text": "получением",
+  "type": "word",
+  "start": 107.24,
+  "end": 107.76
+ },
+ {
+  "text": "кредита",
+  "type": "word",
+  "start": 107.84,
+  "end": 108.32
+ },
+ {
+  "text": "полезно",
+  "type": "word",
+  "start": 108.48,
+  "end": 108.8
+ },
+ {
+  "text": "оценить",
+  "type": "word",
+  "start": 108.96,
+  "end": 109.28
+ },
+ {
+  "text": "не",
+  "type": "word",
+  "start": 109.36,
+  "end": 109.44
+ },
+ {
+  "text": "только",
+  "type": "word",
+  "start": 109.48,
+  "end": 109.76
+ },
+ {
+  "text": "ежемесячный",
+  "type": "word",
+  "start": 109.84,
+  "end": 110.4
+ },
+ {
+  "text": "платёж,",
+  "type": "word",
+  "start": 110.48,
+  "end": 111.12
+ },
+ {
+  "text": "но",
+  "type": "word",
+  "start": 111.2,
+  "end": 111.28
+ },
+ {
+  "text": "и",
+  "type": "word",
+  "start": 111.36,
+  "end": 111.44
+ },
+ {
+  "text": "полную",
+  "type": "word",
+  "start": 111.52,
+  "end": 111.92
+ },
+ {
+  "text": "стоимость",
+  "type": "word",
+  "start": 112.04,
+  "end": 112.48
+ },
+ {
+  "text": "займа.",
+  "type": "word",
+  "start": 112.52,
+  "end": 113.16
+ },
+ {
+  "text": "Получается,",
+  "type": "word",
+  "start": 113.44,
+  "end": 114.16
+ },
+ {
+  "text": "кредит",
+  "type": "word",
+  "start": 114.24,
+  "end": 114.72
+ },
+ {
+  "text": "—",
+  "type": "word",
+  "start": 114.96,
+  "end": 114.987
+ },
+ {
+  "text": "это",
+  "type": "word",
+  "start": 115.013,
+  "end": 115.12
+ },
+ {
+  "text": "возможность",
+  "type": "word",
+  "start": 115.2,
+  "end": 115.76
+ },
+ {
+  "text": "воспользоваться",
+  "type": "word",
+  "start": 115.813,
+  "end": 116.4
+ },
+ {
+  "text": "деньгами",
+  "type": "word",
+  "start": 116.44,
+  "end": 116.88
+ },
+ {
+  "text": "сегодня",
+  "type": "word",
+  "start": 116.96,
+  "end": 117.44
+ },
+ {
+  "text": "в",
+  "type": "word",
+  "start": 117.68,
+  "end": 117.76
+ },
+ {
+  "text": "обмен",
+  "type": "word",
+  "start": 117.84,
+  "end": 118.08
+ },
+ {
+  "text": "на",
+  "type": "word",
+  "start": 118.12,
+  "end": 118.16
+ },
+ {
+  "text": "обязательство",
+  "type": "word",
+  "start": 118.24,
+  "end": 118.96
+ },
+ {
+  "text": "отдавать",
+  "type": "word",
+  "start": 119.04,
+  "end": 119.52
+ },
+ {
+  "text": "часть",
+  "type": "word",
+  "start": 119.6,
+  "end": 119.84
+ },
+ {
+  "text": "своих",
+  "type": "word",
+  "start": 119.88,
+  "end": 120.16
+ },
+ {
+  "text": "доходов",
+  "type": "word",
+  "start": 120.24,
+  "end": 120.64
+ },
+ {
+  "text": "завтра.",
+  "type": "word",
+  "start": 120.76,
+  "end": 121.4
+ },
+ {
+  "text": "Земляне",
+  "type": "word",
+  "start": 121.68,
+  "end": 122.16
+ },
+ {
+  "text": "научились",
+  "type": "word",
+  "start": 122.2,
+  "end": 122.64
+ },
+ {
+  "text": "распоряжаться",
+  "type": "word",
+  "start": 122.72,
+  "end": 123.28
+ },
+ {
+  "text": "деньгами,",
+  "type": "word",
+  "start": 123.36,
+  "end": 124
+ },
+ {
+  "text": "которые",
+  "type": "word",
+  "start": 124.04,
+  "end": 124.4
+ },
+ {
+  "text": "ещё",
+  "type": "word",
+  "start": 124.56,
+  "end": 124.72
+ },
+ {
+  "text": "даже",
+  "type": "word",
+  "start": 124.8,
+  "end": 125.04
+ },
+ {
+  "text": "не",
+  "type": "word",
+  "start": 125.12,
+  "end": 125.2
+ },
+ {
+  "text": "заработали.",
+  "type": "word",
+  "start": 125.24,
+  "end": 126.12
+ },
+ {
+  "text": "Удивительная",
+  "type": "word",
+  "start": 126.4,
+  "end": 127.12
+ },
+ {
+  "text": "цивилизация.",
+  "type": "word",
+  "start": 127.2,
+  "end": 128.36
+ },
+ {
+  "text": "Конец",
+  "type": "word",
+  "start": 128.72,
+  "end": 129.12
+ },
+ {
+  "text": "наблюдения.",
+  "type": "word",
+  "start": 129.173,
+  "end": 130
+ }
+]

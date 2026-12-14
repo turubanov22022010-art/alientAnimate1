@@ -1,0 +1,59 @@
+{
+  "seconds": 8,
+  "audio": null,
+  "pages": [
+    [
+      {
+        "text": "Умножаем",
+        "startMs": 0,
+        "endMs": 1000
+      },
+      {
+        "text": "основание",
+        "startMs": 1000,
+        "endMs": 2000
+      }
+    ],
+    [
+      {
+        "text": "на",
+        "startMs": 2000,
+        "endMs": 3000
+      },
+      {
+        "text": "высоту.",
+        "startMs": 3000,
+        "endMs": 4000
+      }
+    ],
+    [
+      {
+        "text": "Делим",
+        "startMs": 4000,
+        "endMs": 5000
+      },
+      {
+        "text": "пополам",
+        "startMs": 5000,
+        "endMs": 6000
+      }
+    ],
+    [
+      {
+        "text": "и",
+        "startMs": 6000,
+        "endMs": 6667
+      },
+      {
+        "text": "получаем",
+        "startMs": 6667,
+        "endMs": 7333
+      },
+      {
+        "text": "шесть.",
+        "startMs": 7333,
+        "endMs": 8000
+      }
+    ]
+  ]
+}

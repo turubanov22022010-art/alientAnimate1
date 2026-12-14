@@ -1,0 +1,22 @@
+{
+  "name": "alient-animate-motion",
+  "private": true,
+  "scripts": {
+    "check": "node ci/check.cjs",
+    "test": "npm run check",
+    "studio": "remotion studio src/episode.jsx",
+    "cloud:preview": "node ci/render.cjs preview",
+    "cloud:final": "node ci/render.cjs final"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "@remotion/captions": "4.0.549",
+    "@remotion/paths": "4.0.549",
+    "@remotion/shapes": "4.0.549",
+    "@remotion/lottie": "4.0.549"
+  }
+}
