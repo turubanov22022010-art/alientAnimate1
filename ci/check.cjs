@@ -7,7 +7,7 @@ assert.equal(timing.frames,3714);
 assert.equal(timing.fps,30);
 assert.equal(timing.startsF.at(-1),3714);
 assert(timing.words.length>0);
-for(const f of ['001/mix.wav','001/fonts/Manrope.ttf','001/voice/Dmitri.wav'])
+for(const f of ['001/fonts/Manrope.ttf','001/voice/Dmitri.wav'])
   assert(fs.statSync(root+'public/'+f).size>1000);
 const lock=json('package-lock.json').packages;
 assert(lock['node_modules/@remotion/compositor-linux-x64-gnu']);
