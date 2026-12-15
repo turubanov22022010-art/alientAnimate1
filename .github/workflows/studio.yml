@@ -24,9 +24,14 @@ jobs:
       - run: python3 sound.py && npx remotion browser ensure
       - run: npx remotion render Baseline out/baseline.mp4 --scale=0.5 --concurrency=2
       - run: npm run build
+      - run: |
+          if ! command -v ffmpeg; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+          .venv/bin/python gate.py out/master.mp4 out/baseline.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: Showcase
-          path: studio/out/*.mp4
+          path: studio/out/*
           retention-days: 7
           if-no-files-found: error

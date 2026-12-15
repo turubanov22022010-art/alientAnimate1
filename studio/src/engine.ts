@@ -129,14 +129,14 @@ export function scope(c: C, q: number, t: number) {
       4,
     );
   }
-  tag(c, String(Math.round(120 * ease(q / 40))), 0, -9, 63, pearl);
+  tag(c, String(Math.round(120 * ease(q / 15))), 0, -9, 63, pearl);
   tag(c, "B P M", 0, 40, 16, ice);
 }
 export function paint(c: C, f: number, base = false) {
   const t = f / 30,
     m = Math.floor(f / 90),
     q = f % 90,
-    k = ease((q - 76) / 14),
+    k = m===3 ? 0 : ease((q - 76) / 14),
     p = Math.exp(-(f % 15) * 0.23);
   c.save();
   liquid(c, t);
@@ -172,7 +172,7 @@ export function paint(c: C, f: number, base = false) {
   title(
     c,
     ["PULSE", "ORBIT", "TEMPO", "FORM"][m],
-    base ? 60 : q + 4,
+    base ? 60 : q + (m===0?10:4),
     -flip * 236,
     550,
     m === 1 ? ice : pearl,
@@ -186,16 +186,16 @@ export function paint(c: C, f: number, base = false) {
       "01   •   PARTICLE FIELD",
       "02   •   PHASE CHANGE",
       "03   •   SOUND CLOCK",
-      "04   •   TORUS KNOT",
+      "04   •   RING MORPH",
     ][m],
     0,
-    475,
-    17,
+    458,
+    22,
     pearl,
   );
   line(c, -266, 515, 266, 515, "#ffffff40");
   line(c, -266, 515, -266 + (532 * f) / 360, 515, ice, 3);
-  if (!base)
+  if (!base && f>=76 && f<346)
     for (let j = 0; j < 3; j++) {
       const a = (q >= 76 ? q - 76 : q + 14) - j * 2;
       if (a >= 0 && a < 22) {
