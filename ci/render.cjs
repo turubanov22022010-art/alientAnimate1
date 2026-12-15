@@ -23,13 +23,16 @@ const audio = streams.find(s => s.codec_type === 'audio');
 assert(video && video.codec_name === 'h264' && video.width === (final?1080:540)
   && video.height === (final?1920:960) && video.avg_frame_rate === '30/1'
   && Number(video.nb_frames) === timing.frames, 'Ошибка проверки видео');
+let offsets;
 if (timing.audio) {
   assert(audio && audio.codec_name === 'aac' && Math.abs(Number(audio.duration)-timing.frames/30)<0.2,
     'Ошибка проверки звука');
+  if (!original) offsets = require('./verify-voice.cjs').verifyVoice('public/' + timing.audio, file);
 } else {
   assert(!audio && !final);
 }
 const status = [file, video.width+'×'+video.height, '30 FPS', timing.frames+' кадров',
-  'H.264', audio ? 'AAC' : 'Без звука, временный монтаж'].join(' · ');
+  'H.264', audio ? 'AAC' : 'Без звука, временный монтаж',
+  ...(offsets ? ['Сдвиг по третям ролика ' + offsets.join(' / ') + ' мс'] : [])].join(' · ');
 console.log(status);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, status+'\n');
