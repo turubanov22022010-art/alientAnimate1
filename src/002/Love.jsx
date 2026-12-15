@@ -257,7 +257,7 @@ function Gift({f,span,v,q,at,run}){
       </G>
       <Tag x={256} y={601} r={-5} c={V} w={305} z={25} h={62} t={q(7)}>В меню нет</Tag>
     </G>
-    <G x={258} y={464+400*(1-kitchen)} s={kitchen}>
+    <G x={258} y={464+116*(1-kitchen)} s={kitchen}>
       <G y={-203} x={-67} s={.91}><Clock minutes={360} rim={fill('cherry')} f={f}/></G>
       <Type c={N} x={71} y={-187} z={41}>06:00</Type>
       <Oven f={f} heat={1} label="180°"><G y={21-13*v(9,26)} s={.55+.41*v(9,32)}><Bun count={18}/></G></Oven>
