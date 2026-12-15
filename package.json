@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "check": "node ci/check.cjs",
-    "test": "npm run check",
+    "test": "npm run check && node --test ci/series.test.cjs",
     "studio": "remotion studio src/episode.jsx",
     "cloud:preview": "node ci/render.cjs preview",
     "cloud:final": "node ci/render.cjs final"
