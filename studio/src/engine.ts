@@ -151,7 +151,7 @@ export function paint(c: C, f: number, base = false) {
   const flip = m % 2 ? -1 : 1;
   if (!base) {
     c.rotate(0.09 * sin(t * 2) + k * flip * 1.36);
-    c.translate(43 * sin(t * 2) + flip * 350 * (1 - ease((q + 7) / 17)), 0);
+    c.translate(43 * sin(t * 2) + flip * (m===0?0:350) * (1 - ease((q + 7) / 17)), 0);
     const z = 0.88 + (0.17 * q) / 90 + 0.065 * p + k * 2.3;
     c.scale(z, z);
   }
