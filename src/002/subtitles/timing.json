@@ -1,0 +1,2193 @@
+{
+  "id": "002",
+  "fps": 30,
+  "frames": 3120,
+  "audio": "002/voice/VASKO.mp3",
+  "sha256": "2a783193885e2fea59f1161b71a4429e9076a00f6cbe39d5840cd3ee1088bcc4",
+  "scenes": [
+    {
+      "name": "До Луны и обратно",
+      "from": 0,
+      "beats": [
+        5,
+        42,
+        86,
+        149,
+        180,
+        215,
+        258,
+        295
+      ]
+    },
+    {
+      "name": "Объект исследования",
+      "from": 333,
+      "beats": [
+        6,
+        63,
+        127,
+        165
+      ]
+    },
+    {
+      "name": "Сам себе звонит",
+      "from": 537,
+      "beats": [
+        6,
+        50,
+        102,
+        149,
+        190,
+        231,
+        257,
+        300,
+        341
+      ]
+    },
+    {
+      "name": "Круговорот ужина",
+      "from": 907,
+      "beats": [
+        6,
+        41,
+        97,
+        131,
+        172,
+        206,
+        238,
+        293,
+        328
+      ]
+    },
+    {
+      "name": "Три точки",
+      "from": 1296,
+      "beats": [
+        6,
+        24,
+        80,
+        119,
+        153,
+        200,
+        228,
+        274,
+        289
+      ]
+    },
+    {
+      "name": "Редактура",
+      "from": 1624,
+      "beats": [
+        6,
+        50,
+        91,
+        123,
+        155,
+        183,
+        237,
+        284
+      ]
+    },
+    {
+      "name": "Досье",
+      "from": 1931,
+      "beats": [
+        6,
+        33,
+        54,
+        105,
+        151
+      ]
+    },
+    {
+      "name": "Остановка",
+      "from": 2116,
+      "beats": [
+        6,
+        40,
+        55,
+        99,
+        139,
+        184,
+        230,
+        257
+      ]
+    },
+    {
+      "name": "Ответ без слов",
+      "from": 2397,
+      "beats": [
+        6,
+        41,
+        62,
+        114,
+        155,
+        221,
+        254,
+        281,
+        320,
+        359
+      ]
+    },
+    {
+      "name": "Экспонат",
+      "from": 2791,
+      "beats": [
+        6,
+        68,
+        91
+      ]
+    },
+    {
+      "name": "Дежурство",
+      "from": 2904,
+      "beats": [
+        6,
+        33,
+        56,
+        91,
+        126,
+        162
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Свет",
+      "startMs": 180,
+      "endMs": 420,
+      "timestampMs": 180,
+      "confidence": null
+    },
+    {
+      "text": "успевает",
+      "startMs": 480,
+      "endMs": 960,
+      "timestampMs": 480,
+      "confidence": null
+    },
+    {
+      "text": "слетать",
+      "startMs": 1000,
+      "endMs": 1400,
+      "timestampMs": 1000,
+      "confidence": null
+    },
+    {
+      "text": "до",
+      "startMs": 1440,
+      "endMs": 1540,
+      "timestampMs": 1440,
+      "confidence": null
+    },
+    {
+      "text": "Луны",
+      "startMs": 1580,
+      "endMs": 1880,
+      "timestampMs": 1580,
+      "confidence": null
+    },
+    {
+      "text": "и",
+      "startMs": 1980,
+      "endMs": 2040,
+      "timestampMs": 1980,
+      "confidence": null
+    },
+    {
+      "text": "обратно",
+      "startMs": 2120,
+      "endMs": 2640,
+      "timestampMs": 2120,
+      "confidence": null
+    },
+    {
+      "text": "меньше",
+      "startMs": 2880,
+      "endMs": 3220,
+      "timestampMs": 2880,
+      "confidence": null
+    },
+    {
+      "text": "чем",
+      "startMs": 3320,
+      "endMs": 3480,
+      "timestampMs": 3320,
+      "confidence": null
+    },
+    {
+      "text": "за",
+      "startMs": 3560,
+      "endMs": 3700,
+      "timestampMs": 3560,
+      "confidence": null
+    },
+    {
+      "text": "три",
+      "startMs": 3740,
+      "endMs": 3880,
+      "timestampMs": 3740,
+      "confidence": null
+    },
+    {
+      "text": "секунды.",
+      "startMs": 3960,
+      "endMs": 4500,
+      "timestampMs": 3960,
+      "confidence": null
+    },
+    {
+      "text": "Землянин",
+      "startMs": 5000,
+      "endMs": 5440,
+      "timestampMs": 5000,
+      "confidence": null
+    },
+    {
+      "text": "написал",
+      "startMs": 5480,
+      "endMs": 6000,
+      "timestampMs": 5480,
+      "confidence": null
+    },
+    {
+      "text": "«Ты",
+      "startMs": 6020,
+      "endMs": 6460,
+      "timestampMs": 6020,
+      "confidence": null
+    },
+    {
+      "text": "дома?»",
+      "startMs": 6540,
+      "endMs": 6820,
+      "timestampMs": 6540,
+      "confidence": null
+    },
+    {
+      "text": "три",
+      "startMs": 7180,
+      "endMs": 7340,
+      "timestampMs": 7180,
+      "confidence": null
+    },
+    {
+      "text": "часа",
+      "startMs": 7440,
+      "endMs": 7740,
+      "timestampMs": 7440,
+      "confidence": null
+    },
+    {
+      "text": "назад.",
+      "startMs": 7800,
+      "endMs": 8220,
+      "timestampMs": 7800,
+      "confidence": null
+    },
+    {
+      "text": "Ответ",
+      "startMs": 8620,
+      "endMs": 9040,
+      "timestampMs": 8620,
+      "confidence": null
+    },
+    {
+      "text": "всё",
+      "startMs": 9280,
+      "endMs": 9500,
+      "timestampMs": 9280,
+      "confidence": null
+    },
+    {
+      "text": "ещё",
+      "startMs": 9560,
+      "endMs": 9800,
+      "timestampMs": 9560,
+      "confidence": null
+    },
+    {
+      "text": "где-то",
+      "startMs": 9860,
+      "endMs": 10160,
+      "timestampMs": 9860,
+      "confidence": null
+    },
+    {
+      "text": "в",
+      "startMs": 10200,
+      "endMs": 10260,
+      "timestampMs": 10200,
+      "confidence": null
+    },
+    {
+      "text": "пути.",
+      "startMs": 10300,
+      "endMs": 10640,
+      "timestampMs": 10300,
+      "confidence": null
+    },
+    {
+      "text": "Наблюдение",
+      "startMs": 11320,
+      "endMs": 12000,
+      "timestampMs": 11320,
+      "confidence": null
+    },
+    {
+      "text": "номер",
+      "startMs": 12100,
+      "endMs": 12360,
+      "timestampMs": 12100,
+      "confidence": null
+    },
+    {
+      "text": "два.",
+      "startMs": 12460,
+      "endMs": 12720,
+      "timestampMs": 12460,
+      "confidence": null
+    },
+    {
+      "text": "Земляне",
+      "startMs": 13240,
+      "endMs": 13800,
+      "timestampMs": 13240,
+      "confidence": null
+    },
+    {
+      "text": "влюбляются.",
+      "startMs": 14060,
+      "endMs": 14820,
+      "timestampMs": 14060,
+      "confidence": null
+    },
+    {
+      "text": "Мы",
+      "startMs": 15360,
+      "endMs": 15440,
+      "timestampMs": 15360,
+      "confidence": null
+    },
+    {
+      "text": "решили",
+      "startMs": 15480,
+      "endMs": 15840,
+      "timestampMs": 15480,
+      "confidence": null
+    },
+    {
+      "text": "выяснить,",
+      "startMs": 15880,
+      "endMs": 16440,
+      "timestampMs": 15880,
+      "confidence": null
+    },
+    {
+      "text": "как",
+      "startMs": 16640,
+      "endMs": 16820,
+      "timestampMs": 16640,
+      "confidence": null
+    },
+    {
+      "text": "это",
+      "startMs": 16880,
+      "endMs": 17020,
+      "timestampMs": 16880,
+      "confidence": null
+    },
+    {
+      "text": "обнаружить.",
+      "startMs": 17080,
+      "endMs": 17700,
+      "timestampMs": 17080,
+      "confidence": null
+    },
+    {
+      "text": "Обычно",
+      "startMs": 18120,
+      "endMs": 18680,
+      "timestampMs": 18120,
+      "confidence": null
+    },
+    {
+      "text": "этот",
+      "startMs": 18760,
+      "endMs": 18940,
+      "timestampMs": 18760,
+      "confidence": null
+    },
+    {
+      "text": "экземпляр",
+      "startMs": 19000,
+      "endMs": 19460,
+      "timestampMs": 19000,
+      "confidence": null
+    },
+    {
+      "text": "ставит",
+      "startMs": 19580,
+      "endMs": 19860,
+      "timestampMs": 19580,
+      "confidence": null
+    },
+    {
+      "text": "телефон",
+      "startMs": 19920,
+      "endMs": 20320,
+      "timestampMs": 19920,
+      "confidence": null
+    },
+    {
+      "text": "на",
+      "startMs": 20360,
+      "endMs": 20440,
+      "timestampMs": 20360,
+      "confidence": null
+    },
+    {
+      "text": "беззвучный",
+      "startMs": 20500,
+      "endMs": 21160,
+      "timestampMs": 20500,
+      "confidence": null
+    },
+    {
+      "text": "и",
+      "startMs": 21320,
+      "endMs": 21380,
+      "timestampMs": 21320,
+      "confidence": null
+    },
+    {
+      "text": "прекрасно",
+      "startMs": 21480,
+      "endMs": 22060,
+      "timestampMs": 21480,
+      "confidence": null
+    },
+    {
+      "text": "живёт.",
+      "startMs": 22120,
+      "endMs": 22500,
+      "timestampMs": 22120,
+      "confidence": null
+    },
+    {
+      "text": "Сегодня",
+      "startMs": 22880,
+      "endMs": 23540,
+      "timestampMs": 22880,
+      "confidence": null
+    },
+    {
+      "text": "он",
+      "startMs": 23620,
+      "endMs": 23740,
+      "timestampMs": 23620,
+      "confidence": null
+    },
+    {
+      "text": "проверил,",
+      "startMs": 23780,
+      "endMs": 24180,
+      "timestampMs": 23780,
+      "confidence": null
+    },
+    {
+      "text": "не",
+      "startMs": 24260,
+      "endMs": 24360,
+      "timestampMs": 24260,
+      "confidence": null
+    },
+    {
+      "text": "сломался",
+      "startMs": 24420,
+      "endMs": 24900,
+      "timestampMs": 24420,
+      "confidence": null
+    },
+    {
+      "text": "ли",
+      "startMs": 24920,
+      "endMs": 25020,
+      "timestampMs": 24920,
+      "confidence": null
+    },
+    {
+      "text": "звук.",
+      "startMs": 25100,
+      "endMs": 25380,
+      "timestampMs": 25100,
+      "confidence": null
+    },
+    {
+      "text": "Позвонил",
+      "startMs": 25640,
+      "endMs": 26100,
+      "timestampMs": 25640,
+      "confidence": null
+    },
+    {
+      "text": "себе",
+      "startMs": 26200,
+      "endMs": 26420,
+      "timestampMs": 26200,
+      "confidence": null
+    },
+    {
+      "text": "с",
+      "startMs": 26480,
+      "endMs": 26520,
+      "timestampMs": 26480,
+      "confidence": null
+    },
+    {
+      "text": "рабочего",
+      "startMs": 26560,
+      "endMs": 27060,
+      "timestampMs": 26560,
+      "confidence": null
+    },
+    {
+      "text": "номера.",
+      "startMs": 27120,
+      "endMs": 27500,
+      "timestampMs": 27120,
+      "confidence": null
+    },
+    {
+      "text": "Звук,",
+      "startMs": 27940,
+      "endMs": 28220,
+      "timestampMs": 27940,
+      "confidence": null
+    },
+    {
+      "text": "к",
+      "startMs": 28360,
+      "endMs": 28400,
+      "timestampMs": 28360,
+      "confidence": null
+    },
+    {
+      "text": "сожалению,",
+      "startMs": 28460,
+      "endMs": 29100,
+      "timestampMs": 28460,
+      "confidence": null
+    },
+    {
+      "text": "не",
+      "startMs": 29300,
+      "endMs": 29380,
+      "timestampMs": 29300,
+      "confidence": null
+    },
+    {
+      "text": "сломался.",
+      "startMs": 29460,
+      "endMs": 30080,
+      "timestampMs": 29460,
+      "confidence": null
+    },
+    {
+      "text": "За",
+      "startMs": 30460,
+      "endMs": 30560,
+      "timestampMs": 30460,
+      "confidence": null
+    },
+    {
+      "text": "время",
+      "startMs": 30600,
+      "endMs": 30840,
+      "timestampMs": 30600,
+      "confidence": null
+    },
+    {
+      "text": "ожидания",
+      "startMs": 30900,
+      "endMs": 31560,
+      "timestampMs": 30900,
+      "confidence": null
+    },
+    {
+      "text": "он",
+      "startMs": 31620,
+      "endMs": 31700,
+      "timestampMs": 31620,
+      "confidence": null
+    },
+    {
+      "text": "успел",
+      "startMs": 31760,
+      "endMs": 32100,
+      "timestampMs": 31760,
+      "confidence": null
+    },
+    {
+      "text": "приготовить",
+      "startMs": 32119,
+      "endMs": 32759,
+      "timestampMs": 32119,
+      "confidence": null
+    },
+    {
+      "text": "ужин,",
+      "startMs": 32900,
+      "endMs": 33160,
+      "timestampMs": 32900,
+      "confidence": null
+    },
+    {
+      "text": "остыть",
+      "startMs": 33480,
+      "endMs": 33920,
+      "timestampMs": 33480,
+      "confidence": null
+    },
+    {
+      "text": "к",
+      "startMs": 33960,
+      "endMs": 34000,
+      "timestampMs": 33960,
+      "confidence": null
+    },
+    {
+      "text": "ужину",
+      "startMs": 34080,
+      "endMs": 34580,
+      "timestampMs": 34080,
+      "confidence": null
+    },
+    {
+      "text": "и",
+      "startMs": 34640,
+      "endMs": 34700,
+      "timestampMs": 34640,
+      "confidence": null
+    },
+    {
+      "text": "разогреть",
+      "startMs": 34740,
+      "endMs": 35320,
+      "timestampMs": 34740,
+      "confidence": null
+    },
+    {
+      "text": "ужин.",
+      "startMs": 35420,
+      "endMs": 35720,
+      "timestampMs": 35420,
+      "confidence": null
+    },
+    {
+      "text": "А",
+      "startMs": 35980,
+      "endMs": 36040,
+      "timestampMs": 35980,
+      "confidence": null
+    },
+    {
+      "text": "ещё",
+      "startMs": 36120,
+      "endMs": 36380,
+      "timestampMs": 36120,
+      "confidence": null
+    },
+    {
+      "text": "выяснил,",
+      "startMs": 36440,
+      "endMs": 36940,
+      "timestampMs": 36440,
+      "confidence": null
+    },
+    {
+      "text": "что",
+      "startMs": 37120,
+      "endMs": 37240,
+      "timestampMs": 37120,
+      "confidence": null
+    },
+    {
+      "text": "она",
+      "startMs": 37300,
+      "endMs": 37460,
+      "timestampMs": 37300,
+      "confidence": null
+    },
+    {
+      "text": "была",
+      "startMs": 37480,
+      "endMs": 37680,
+      "timestampMs": 37480,
+      "confidence": null
+    },
+    {
+      "text": "в",
+      "startMs": 37720,
+      "endMs": 37760,
+      "timestampMs": 37720,
+      "confidence": null
+    },
+    {
+      "text": "сети",
+      "startMs": 37800,
+      "endMs": 38120,
+      "timestampMs": 37800,
+      "confidence": null
+    },
+    {
+      "text": "двенадцать",
+      "startMs": 38200,
+      "endMs": 38840,
+      "timestampMs": 38200,
+      "confidence": null
+    },
+    {
+      "text": "минут",
+      "startMs": 38900,
+      "endMs": 39220,
+      "timestampMs": 38900,
+      "confidence": null
+    },
+    {
+      "text": "назад.",
+      "startMs": 39260,
+      "endMs": 39680,
+      "timestampMs": 39260,
+      "confidence": null
+    },
+    {
+      "text": "Точность",
+      "startMs": 40040,
+      "endMs": 40480,
+      "timestampMs": 40040,
+      "confidence": null
+    },
+    {
+      "text": "наблюдений",
+      "startMs": 40520,
+      "endMs": 41160,
+      "timestampMs": 40520,
+      "confidence": null
+    },
+    {
+      "text": "у",
+      "startMs": 41200,
+      "endMs": 41260,
+      "timestampMs": 41200,
+      "confidence": null
+    },
+    {
+      "text": "любителей",
+      "startMs": 41300,
+      "endMs": 41860,
+      "timestampMs": 41300,
+      "confidence": null
+    },
+    {
+      "text": "поразительная.",
+      "startMs": 42060,
+      "endMs": 42900,
+      "timestampMs": 42060,
+      "confidence": null
+    },
+    {
+      "text": "На",
+      "startMs": 43420,
+      "endMs": 43500,
+      "timestampMs": 43420,
+      "confidence": null
+    },
+    {
+      "text": "экране",
+      "startMs": 43560,
+      "endMs": 43980,
+      "timestampMs": 43560,
+      "confidence": null
+    },
+    {
+      "text": "появилось",
+      "startMs": 44020,
+      "endMs": 44640,
+      "timestampMs": 44020,
+      "confidence": null
+    },
+    {
+      "text": "«печатает».",
+      "startMs": 44880,
+      "endMs": 45540,
+      "timestampMs": 44880,
+      "confidence": null
+    },
+    {
+      "text": "Три",
+      "startMs": 45900,
+      "endMs": 46020,
+      "timestampMs": 45900,
+      "confidence": null
+    },
+    {
+      "text": "маленькие",
+      "startMs": 46120,
+      "endMs": 46580,
+      "timestampMs": 46120,
+      "confidence": null
+    },
+    {
+      "text": "точки",
+      "startMs": 46680,
+      "endMs": 47060,
+      "timestampMs": 46680,
+      "confidence": null
+    },
+    {
+      "text": "держат",
+      "startMs": 47180,
+      "endMs": 47520,
+      "timestampMs": 47180,
+      "confidence": null
+    },
+    {
+      "text": "в",
+      "startMs": 47560,
+      "endMs": 47580,
+      "timestampMs": 47560,
+      "confidence": null
+    },
+    {
+      "text": "напряжении",
+      "startMs": 47620,
+      "endMs": 48280,
+      "timestampMs": 47620,
+      "confidence": null
+    },
+    {
+      "text": "взрослое",
+      "startMs": 48340,
+      "endMs": 48920,
+      "timestampMs": 48340,
+      "confidence": null
+    },
+    {
+      "text": "млекопитающее",
+      "startMs": 48960,
+      "endMs": 49820,
+      "timestampMs": 48960,
+      "confidence": null
+    },
+    {
+      "text": "с",
+      "startMs": 49880,
+      "endMs": 49920,
+      "timestampMs": 49880,
+      "confidence": null
+    },
+    {
+      "text": "ипотекой.",
+      "startMs": 49960,
+      "endMs": 50560,
+      "timestampMs": 49960,
+      "confidence": null
+    },
+    {
+      "text": "Точки",
+      "startMs": 50840,
+      "endMs": 51300,
+      "timestampMs": 50840,
+      "confidence": null
+    },
+    {
+      "text": "исчезли.",
+      "startMs": 51400,
+      "endMs": 51980,
+      "timestampMs": 51400,
+      "confidence": null
+    },
+    {
+      "text": "Мы",
+      "startMs": 52360,
+      "endMs": 52500,
+      "timestampMs": 52360,
+      "confidence": null
+    },
+    {
+      "text": "тоже",
+      "startMs": 52540,
+      "endMs": 52800,
+      "timestampMs": 52540,
+      "confidence": null
+    },
+    {
+      "text": "слегка",
+      "startMs": 52860,
+      "endMs": 53180,
+      "timestampMs": 52860,
+      "confidence": null
+    },
+    {
+      "text": "занервничали.",
+      "startMs": 53220,
+      "endMs": 53940,
+      "timestampMs": 53220,
+      "confidence": null
+    },
+    {
+      "text": "Наконец-то",
+      "startMs": 54360,
+      "endMs": 54980,
+      "timestampMs": 54360,
+      "confidence": null
+    },
+    {
+      "text": "ответ.",
+      "startMs": 55020,
+      "endMs": 55420,
+      "timestampMs": 55020,
+      "confidence": null
+    },
+    {
+      "text": "«Да.",
+      "startMs": 55840,
+      "endMs": 56040,
+      "timestampMs": 55840,
+      "confidence": null
+    },
+    {
+      "text": "А",
+      "startMs": 56380,
+      "endMs": 56420,
+      "timestampMs": 56380,
+      "confidence": null
+    },
+    {
+      "text": "что?»",
+      "startMs": 56520,
+      "endMs": 56700,
+      "timestampMs": 56520,
+      "confidence": null
+    },
+    {
+      "text": "Семнадцать",
+      "startMs": 57180,
+      "endMs": 57800,
+      "timestampMs": 57180,
+      "confidence": null
+    },
+    {
+      "text": "минут",
+      "startMs": 57860,
+      "endMs": 58200,
+      "timestampMs": 57860,
+      "confidence": null
+    },
+    {
+      "text": "он",
+      "startMs": 58260,
+      "endMs": 58380,
+      "timestampMs": 58260,
+      "confidence": null
+    },
+    {
+      "text": "подбирал",
+      "startMs": 58420,
+      "endMs": 58820,
+      "timestampMs": 58420,
+      "confidence": null
+    },
+    {
+      "text": "слова,",
+      "startMs": 58880,
+      "endMs": 59200,
+      "timestampMs": 58880,
+      "confidence": null
+    },
+    {
+      "text": "чтобы",
+      "startMs": 59340,
+      "endMs": 59600,
+      "timestampMs": 59340,
+      "confidence": null
+    },
+    {
+      "text": "прозвучать",
+      "startMs": 59640,
+      "endMs": 60200,
+      "timestampMs": 59640,
+      "confidence": null
+    },
+    {
+      "text": "как",
+      "startMs": 60260,
+      "endMs": 60460,
+      "timestampMs": 60260,
+      "confidence": null
+    },
+    {
+      "text": "можно",
+      "startMs": 60540,
+      "endMs": 60860,
+      "timestampMs": 60540,
+      "confidence": null
+    },
+    {
+      "text": "естественнее.",
+      "startMs": 60940,
+      "endMs": 61680,
+      "timestampMs": 60940,
+      "confidence": null
+    },
+    {
+      "text": "В",
+      "startMs": 62060,
+      "endMs": 62080,
+      "timestampMs": 62060,
+      "confidence": null
+    },
+    {
+      "text": "итоге",
+      "startMs": 62140,
+      "endMs": 62460,
+      "timestampMs": 62140,
+      "confidence": null
+    },
+    {
+      "text": "получилось",
+      "startMs": 62500,
+      "endMs": 63140,
+      "timestampMs": 62500,
+      "confidence": null
+    },
+    {
+      "text": "«Да",
+      "startMs": 63620,
+      "endMs": 63740,
+      "timestampMs": 63620,
+      "confidence": null
+    },
+    {
+      "text": "так».",
+      "startMs": 63820,
+      "endMs": 64060,
+      "timestampMs": 63820,
+      "confidence": null
+    },
+    {
+      "text": "На",
+      "startMs": 64599,
+      "endMs": 64700,
+      "timestampMs": 64599,
+      "confidence": null
+    },
+    {
+      "text": "этом",
+      "startMs": 64760,
+      "endMs": 64980,
+      "timestampMs": 64760,
+      "confidence": null
+    },
+    {
+      "text": "месте",
+      "startMs": 65040,
+      "endMs": 65400,
+      "timestampMs": 65040,
+      "confidence": null
+    },
+    {
+      "text": "мы",
+      "startMs": 65500,
+      "endMs": 65620,
+      "timestampMs": 65500,
+      "confidence": null
+    },
+    {
+      "text": "чуть",
+      "startMs": 65680,
+      "endMs": 65880,
+      "timestampMs": 65680,
+      "confidence": null
+    },
+    {
+      "text": "было",
+      "startMs": 65920,
+      "endMs": 66140,
+      "timestampMs": 65920,
+      "confidence": null
+    },
+    {
+      "text": "не",
+      "startMs": 66180,
+      "endMs": 66280,
+      "timestampMs": 66180,
+      "confidence": null
+    },
+    {
+      "text": "закрыли",
+      "startMs": 66320,
+      "endMs": 66760,
+      "timestampMs": 66320,
+      "confidence": null
+    },
+    {
+      "text": "исследование.",
+      "startMs": 66800,
+      "endMs": 67520,
+      "timestampMs": 66800,
+      "confidence": null
+    },
+    {
+      "text": "Но",
+      "startMs": 67900,
+      "endMs": 68100,
+      "timestampMs": 67900,
+      "confidence": null
+    },
+    {
+      "text": "утром",
+      "startMs": 68200,
+      "endMs": 68560,
+      "timestampMs": 68200,
+      "confidence": null
+    },
+    {
+      "text": "заметили",
+      "startMs": 68840,
+      "endMs": 69380,
+      "timestampMs": 68840,
+      "confidence": null
+    },
+    {
+      "text": "кое-что",
+      "startMs": 69440,
+      "endMs": 69840,
+      "timestampMs": 69440,
+      "confidence": null
+    },
+    {
+      "text": "странное.",
+      "startMs": 69980,
+      "endMs": 70480,
+      "timestampMs": 69980,
+      "confidence": null
+    },
+    {
+      "text": "По",
+      "startMs": 70760,
+      "endMs": 70820,
+      "timestampMs": 70760,
+      "confidence": null
+    },
+    {
+      "text": "пути",
+      "startMs": 70880,
+      "endMs": 71120,
+      "timestampMs": 70880,
+      "confidence": null
+    },
+    {
+      "text": "на",
+      "startMs": 71160,
+      "endMs": 71220,
+      "timestampMs": 71160,
+      "confidence": null
+    },
+    {
+      "text": "работу",
+      "startMs": 71260,
+      "endMs": 71780,
+      "timestampMs": 71260,
+      "confidence": null
+    },
+    {
+      "text": "он",
+      "startMs": 71880,
+      "endMs": 72000,
+      "timestampMs": 71880,
+      "confidence": null
+    },
+    {
+      "text": "вышел",
+      "startMs": 72060,
+      "endMs": 72360,
+      "timestampMs": 72060,
+      "confidence": null
+    },
+    {
+      "text": "на",
+      "startMs": 72400,
+      "endMs": 72460,
+      "timestampMs": 72400,
+      "confidence": null
+    },
+    {
+      "text": "остановку",
+      "startMs": 72500,
+      "endMs": 73080,
+      "timestampMs": 72500,
+      "confidence": null
+    },
+    {
+      "text": "раньше.",
+      "startMs": 73120,
+      "endMs": 73520,
+      "timestampMs": 73120,
+      "confidence": null
+    },
+    {
+      "text": "Зашёл",
+      "startMs": 73860,
+      "endMs": 74220,
+      "timestampMs": 73860,
+      "confidence": null
+    },
+    {
+      "text": "в",
+      "startMs": 74260,
+      "endMs": 74300,
+      "timestampMs": 74260,
+      "confidence": null
+    },
+    {
+      "text": "пекарню.",
+      "startMs": 74340,
+      "endMs": 74880,
+      "timestampMs": 74340,
+      "confidence": null
+    },
+    {
+      "text": "Взял",
+      "startMs": 75200,
+      "endMs": 75520,
+      "timestampMs": 75200,
+      "confidence": null
+    },
+    {
+      "text": "две",
+      "startMs": 75580,
+      "endMs": 75720,
+      "timestampMs": 75580,
+      "confidence": null
+    },
+    {
+      "text": "булочки.",
+      "startMs": 75820,
+      "endMs": 76340,
+      "timestampMs": 75820,
+      "confidence": null
+    },
+    {
+      "text": "Одну",
+      "startMs": 76700,
+      "endMs": 77020,
+      "timestampMs": 76700,
+      "confidence": null
+    },
+    {
+      "text": "без",
+      "startMs": 77220,
+      "endMs": 77400,
+      "timestampMs": 77220,
+      "confidence": null
+    },
+    {
+      "text": "изюма.",
+      "startMs": 77480,
+      "endMs": 77880,
+      "timestampMs": 77480,
+      "confidence": null
+    },
+    {
+      "text": "Сам",
+      "startMs": 78220,
+      "endMs": 78400,
+      "timestampMs": 78220,
+      "confidence": null
+    },
+    {
+      "text": "он",
+      "startMs": 78440,
+      "endMs": 78520,
+      "timestampMs": 78440,
+      "confidence": null
+    },
+    {
+      "text": "изюм",
+      "startMs": 78580,
+      "endMs": 79000,
+      "timestampMs": 78580,
+      "confidence": null
+    },
+    {
+      "text": "очень",
+      "startMs": 79120,
+      "endMs": 79380,
+      "timestampMs": 79120,
+      "confidence": null
+    },
+    {
+      "text": "любит.",
+      "startMs": 79420,
+      "endMs": 79760,
+      "timestampMs": 79420,
+      "confidence": null
+    },
+    {
+      "text": "На",
+      "startMs": 80140,
+      "endMs": 80220,
+      "timestampMs": 80140,
+      "confidence": null
+    },
+    {
+      "text": "следующий",
+      "startMs": 80320,
+      "endMs": 80840,
+      "timestampMs": 80320,
+      "confidence": null
+    },
+    {
+      "text": "день",
+      "startMs": 80900,
+      "endMs": 81220,
+      "timestampMs": 80900,
+      "confidence": null
+    },
+    {
+      "text": "у",
+      "startMs": 81280,
+      "endMs": 81340,
+      "timestampMs": 81280,
+      "confidence": null
+    },
+    {
+      "text": "его",
+      "startMs": 81400,
+      "endMs": 81560,
+      "timestampMs": 81400,
+      "confidence": null
+    },
+    {
+      "text": "двери",
+      "startMs": 81620,
+      "endMs": 81920,
+      "timestampMs": 81620,
+      "confidence": null
+    },
+    {
+      "text": "стоял",
+      "startMs": 82000,
+      "endMs": 82360,
+      "timestampMs": 82000,
+      "confidence": null
+    },
+    {
+      "text": "бумажный",
+      "startMs": 82400,
+      "endMs": 82900,
+      "timestampMs": 82400,
+      "confidence": null
+    },
+    {
+      "text": "пакет.",
+      "startMs": 82940,
+      "endMs": 83340,
+      "timestampMs": 82940,
+      "confidence": null
+    },
+    {
+      "text": "Внутри",
+      "startMs": 83720,
+      "endMs": 84100,
+      "timestampMs": 83720,
+      "confidence": null
+    },
+    {
+      "text": "была",
+      "startMs": 84160,
+      "endMs": 84400,
+      "timestampMs": 84160,
+      "confidence": null
+    },
+    {
+      "text": "булочка",
+      "startMs": 84480,
+      "endMs": 85000,
+      "timestampMs": 84480,
+      "confidence": null
+    },
+    {
+      "text": "с",
+      "startMs": 85080,
+      "endMs": 85140,
+      "timestampMs": 85080,
+      "confidence": null
+    },
+    {
+      "text": "двойной",
+      "startMs": 85200,
+      "endMs": 85700,
+      "timestampMs": 85200,
+      "confidence": null
+    },
+    {
+      "text": "порцией",
+      "startMs": 85840,
+      "endMs": 86380,
+      "timestampMs": 85840,
+      "confidence": null
+    },
+    {
+      "text": "изюма.",
+      "startMs": 86480,
+      "endMs": 86920,
+      "timestampMs": 86480,
+      "confidence": null
+    },
+    {
+      "text": "Мы",
+      "startMs": 87300,
+      "endMs": 87420,
+      "timestampMs": 87300,
+      "confidence": null
+    },
+    {
+      "text": "проверили.",
+      "startMs": 87460,
+      "endMs": 88020,
+      "timestampMs": 87460,
+      "confidence": null
+    },
+    {
+      "text": "В",
+      "startMs": 88380,
+      "endMs": 88420,
+      "timestampMs": 88380,
+      "confidence": null
+    },
+    {
+      "text": "этой",
+      "startMs": 88480,
+      "endMs": 88680,
+      "timestampMs": 88480,
+      "confidence": null
+    },
+    {
+      "text": "пекарне",
+      "startMs": 88700,
+      "endMs": 89220,
+      "timestampMs": 88700,
+      "confidence": null
+    },
+    {
+      "text": "таких",
+      "startMs": 89280,
+      "endMs": 89640,
+      "timestampMs": 89280,
+      "confidence": null
+    },
+    {
+      "text": "не",
+      "startMs": 89680,
+      "endMs": 89780,
+      "timestampMs": 89680,
+      "confidence": null
+    },
+    {
+      "text": "делают.",
+      "startMs": 89840,
+      "endMs": 90280,
+      "timestampMs": 89840,
+      "confidence": null
+    },
+    {
+      "text": "Она",
+      "startMs": 90580,
+      "endMs": 90780,
+      "timestampMs": 90580,
+      "confidence": null
+    },
+    {
+      "text": "встала",
+      "startMs": 90820,
+      "endMs": 91200,
+      "timestampMs": 90820,
+      "confidence": null
+    },
+    {
+      "text": "в",
+      "startMs": 91240,
+      "endMs": 91280,
+      "timestampMs": 91240,
+      "confidence": null
+    },
+    {
+      "text": "шесть",
+      "startMs": 91340,
+      "endMs": 91660,
+      "timestampMs": 91340,
+      "confidence": null
+    },
+    {
+      "text": "и",
+      "startMs": 91880,
+      "endMs": 91920,
+      "timestampMs": 91880,
+      "confidence": null
+    },
+    {
+      "text": "испекла",
+      "startMs": 91980,
+      "endMs": 92540,
+      "timestampMs": 91980,
+      "confidence": null
+    },
+    {
+      "text": "сама.",
+      "startMs": 92600,
+      "endMs": 92960,
+      "timestampMs": 92600,
+      "confidence": null
+    },
+    {
+      "text": "Пожалуй,",
+      "startMs": 93260,
+      "endMs": 93780,
+      "timestampMs": 93260,
+      "confidence": null
+    },
+    {
+      "text": "вот",
+      "startMs": 94040,
+      "endMs": 94300,
+      "timestampMs": 94040,
+      "confidence": null
+    },
+    {
+      "text": "этот",
+      "startMs": 94400,
+      "endMs": 94640,
+      "timestampMs": 94400,
+      "confidence": null
+    },
+    {
+      "text": "пакет",
+      "startMs": 94680,
+      "endMs": 95080,
+      "timestampMs": 94680,
+      "confidence": null
+    },
+    {
+      "text": "мы",
+      "startMs": 95320,
+      "endMs": 95440,
+      "timestampMs": 95320,
+      "confidence": null
+    },
+    {
+      "text": "и",
+      "startMs": 95480,
+      "endMs": 95520,
+      "timestampMs": 95480,
+      "confidence": null
+    },
+    {
+      "text": "заберём",
+      "startMs": 95580,
+      "endMs": 96020,
+      "timestampMs": 95580,
+      "confidence": null
+    },
+    {
+      "text": "в",
+      "startMs": 96080,
+      "endMs": 96100,
+      "timestampMs": 96080,
+      "confidence": null
+    },
+    {
+      "text": "музей.",
+      "startMs": 96160,
+      "endMs": 96560,
+      "timestampMs": 96160,
+      "confidence": null
+    },
+    {
+      "text": "И",
+      "startMs": 97040,
+      "endMs": 97060,
+      "timestampMs": 97040,
+      "confidence": null
+    },
+    {
+      "text": "ещё.",
+      "startMs": 97140,
+      "endMs": 97460,
+      "timestampMs": 97140,
+      "confidence": null
+    },
+    {
+      "text": "Если",
+      "startMs": 97920,
+      "endMs": 98180,
+      "timestampMs": 97920,
+      "confidence": null
+    },
+    {
+      "text": "с",
+      "startMs": 98220,
+      "endMs": 98260,
+      "timestampMs": 98220,
+      "confidence": null
+    },
+    {
+      "text": "Земли",
+      "startMs": 98300,
+      "endMs": 98620,
+      "timestampMs": 98300,
+      "confidence": null
+    },
+    {
+      "text": "что-нибудь",
+      "startMs": 98700,
+      "endMs": 99140,
+      "timestampMs": 98700,
+      "confidence": null
+    },
+    {
+      "text": "придёт,",
+      "startMs": 99180,
+      "endMs": 99540,
+      "timestampMs": 99180,
+      "confidence": null
+    },
+    {
+      "text": "разбудите",
+      "startMs": 99860,
+      "endMs": 100360,
+      "timestampMs": 99860,
+      "confidence": null
+    },
+    {
+      "text": "меня.",
+      "startMs": 100400,
+      "endMs": 100660,
+      "timestampMs": 100400,
+      "confidence": null
+    },
+    {
+      "text": "В",
+      "startMs": 101040,
+      "endMs": 101080,
+      "timestampMs": 101040,
+      "confidence": null
+    },
+    {
+      "text": "любое",
+      "startMs": 101120,
+      "endMs": 101440,
+      "timestampMs": 101120,
+      "confidence": null
+    },
+    {
+      "text": "время.",
+      "startMs": 101480,
+      "endMs": 101820,
+      "timestampMs": 101480,
+      "confidence": null
+    },
+    {
+      "text": "Конец",
+      "startMs": 102240,
+      "endMs": 102620,
+      "timestampMs": 102240,
+      "confidence": null
+    },
+    {
+      "text": "наблюдения.",
+      "startMs": 102660,
+      "endMs": 103300,
+      "timestampMs": 102660,
+      "confidence": null
+    }
+  ],
+  "pages": [
+    {
+      "a": 0,
+      "b": 3,
+      "start": 150,
+      "end": 1410
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "start": 1410,
+      "end": 2850
+    },
+    {
+      "a": 7,
+      "b": 12,
+      "start": 2850,
+      "end": 4725
+    },
+    {
+      "a": 12,
+      "b": 14,
+      "start": 4970,
+      "end": 5990
+    },
+    {
+      "a": 14,
+      "b": 16,
+      "start": 5990,
+      "end": 7045
+    },
+    {
+      "a": 16,
+      "b": 19,
+      "start": 7150,
+      "end": 8445
+    },
+    {
+      "a": 19,
+      "b": 22,
+      "start": 8590,
+      "end": 9830
+    },
+    {
+      "a": 22,
+      "b": 25,
+      "start": 9830,
+      "end": 10865
+    },
+    {
+      "a": 25,
+      "b": 28,
+      "start": 11290,
+      "end": 12945
+    },
+    {
+      "a": 28,
+      "b": 30,
+      "start": 13210,
+      "end": 15045
+    },
+    {
+      "a": 30,
+      "b": 33,
+      "start": 15330,
+      "end": 16610
+    },
+    {
+      "a": 33,
+      "b": 36,
+      "start": 16610,
+      "end": 17925
+    },
+    {
+      "a": 36,
+      "b": 39,
+      "start": 18090,
+      "end": 19550
+    },
+    {
+      "a": 39,
+      "b": 43,
+      "start": 19550,
+      "end": 21290
+    },
+    {
+      "a": 43,
+      "b": 46,
+      "start": 21290,
+      "end": 22725
+    },
+    {
+      "a": 46,
+      "b": 49,
+      "start": 22850,
+      "end": 24230
+    },
+    {
+      "a": 49,
+      "b": 53,
+      "start": 24230,
+      "end": 25605
+    },
+    {
+      "a": 53,
+      "b": 55,
+      "start": 25610,
+      "end": 26450
+    },
+    {
+      "a": 55,
+      "b": 58,
+      "start": 26450,
+      "end": 27725
+    },
+    {
+      "a": 58,
+      "b": 61,
+      "start": 27910,
+      "end": 29270
+    },
+    {
+      "a": 61,
+      "b": 63,
+      "start": 29270,
+      "end": 30305
+    },
+    {
+      "a": 63,
+      "b": 66,
+      "start": 30430,
+      "end": 31590
+    },
+    {
+      "a": 66,
+      "b": 70,
+      "start": 31590,
+      "end": 33385
+    },
+    {
+      "a": 70,
+      "b": 73,
+      "start": 33450,
+      "end": 34610
+    },
+    {
+      "a": 73,
+      "b": 76,
+      "start": 34610,
+      "end": 35945
+    },
+    {
+      "a": 76,
+      "b": 79,
+      "start": 35950,
+      "end": 37090
+    },
+    {
+      "a": 79,
+      "b": 84,
+      "start": 37090,
+      "end": 38170
+    },
+    {
+      "a": 84,
+      "b": 87,
+      "start": 38170,
+      "end": 39905
+    },
+    {
+      "a": 87,
+      "b": 89,
+      "start": 40010,
+      "end": 41170
+    },
+    {
+      "a": 89,
+      "b": 92,
+      "start": 41170,
+      "end": 43125
+    },
+    {
+      "a": 92,
+      "b": 94,
+      "start": 43390,
+      "end": 43990
+    },
+    {
+      "a": 94,
+      "b": 96,
+      "start": 43990,
+      "end": 45765
+    },
+    {
+      "a": 96,
+      "b": 99,
+      "start": 45870,
+      "end": 47150
+    },
+    {
+      "a": 99,
+      "b": 102,
+      "start": 47150,
+      "end": 48310
+    },
+    {
+      "a": 102,
+      "b": 104,
+      "start": 48310,
+      "end": 49850
+    },
+    {
+      "a": 104,
+      "b": 106,
+      "start": 49850,
+      "end": 50785
+    },
+    {
+      "a": 106,
+      "b": 108,
+      "start": 50810,
+      "end": 52205
+    },
+    {
+      "a": 108,
+      "b": 110,
+      "start": 52330,
+      "end": 52830
+    },
+    {
+      "a": 110,
+      "b": 112,
+      "start": 52830,
+      "end": 54165
+    },
+    {
+      "a": 112,
+      "b": 114,
+      "start": 54330,
+      "end": 55645
+    },
+    {
+      "a": 114,
+      "b": 117,
+      "start": 55810,
+      "end": 56925
+    },
+    {
+      "a": 117,
+      "b": 119,
+      "start": 57150,
+      "end": 58230
+    },
+    {
+      "a": 119,
+      "b": 122,
+      "start": 58230,
+      "end": 59310
+    },
+    {
+      "a": 122,
+      "b": 124,
+      "start": 59310,
+      "end": 60230
+    },
+    {
+      "a": 124,
+      "b": 127,
+      "start": 60230,
+      "end": 61905
+    },
+    {
+      "a": 127,
+      "b": 130,
+      "start": 62030,
+      "end": 63365
+    },
+    {
+      "a": 130,
+      "b": 132,
+      "start": 63590,
+      "end": 64285
+    },
+    {
+      "a": 132,
+      "b": 135,
+      "start": 64569,
+      "end": 65470
+    },
+    {
+      "a": 135,
+      "b": 138,
+      "start": 65470,
+      "end": 66150
+    },
+    {
+      "a": 138,
+      "b": 141,
+      "start": 66150,
+      "end": 67745
+    },
+    {
+      "a": 141,
+      "b": 144,
+      "start": 67870,
+      "end": 69410
+    },
+    {
+      "a": 144,
+      "b": 146,
+      "start": 69410,
+      "end": 70705
+    },
+    {
+      "a": 146,
+      "b": 150,
+      "start": 70730,
+      "end": 71850
+    },
+    {
+      "a": 150,
+      "b": 152,
+      "start": 71850,
+      "end": 72370
+    },
+    {
+      "a": 152,
+      "b": 155,
+      "start": 72370,
+      "end": 73745
+    },
+    {
+      "a": 155,
+      "b": 158,
+      "start": 73830,
+      "end": 75105
+    },
+    {
+      "a": 158,
+      "b": 161,
+      "start": 75170,
+      "end": 76565
+    },
+    {
+      "a": 161,
+      "b": 164,
+      "start": 76670,
+      "end": 78105
+    },
+    {
+      "a": 164,
+      "b": 167,
+      "start": 78190,
+      "end": 79090
+    },
+    {
+      "a": 167,
+      "b": 169,
+      "start": 79090,
+      "end": 79985
+    },
+    {
+      "a": 169,
+      "b": 172,
+      "start": 80110,
+      "end": 81250
+    },
+    {
+      "a": 172,
+      "b": 175,
+      "start": 81250,
+      "end": 81970
+    },
+    {
+      "a": 175,
+      "b": 178,
+      "start": 81970,
+      "end": 83565
+    },
+    {
+      "a": 178,
+      "b": 181,
+      "start": 83690,
+      "end": 85050
+    },
+    {
+      "a": 181,
+      "b": 185,
+      "start": 85050,
+      "end": 87145
+    },
+    {
+      "a": 185,
+      "b": 187,
+      "start": 87270,
+      "end": 88245
+    },
+    {
+      "a": 187,
+      "b": 190,
+      "start": 88350,
+      "end": 89250
+    },
+    {
+      "a": 190,
+      "b": 193,
+      "start": 89250,
+      "end": 90505
+    },
+    {
+      "a": 193,
+      "b": 197,
+      "start": 90550,
+      "end": 91850
+    },
+    {
+      "a": 197,
+      "b": 200,
+      "start": 91850,
+      "end": 93185
+    },
+    {
+      "a": 200,
+      "b": 204,
+      "start": 93230,
+      "end": 95290
+    },
+    {
+      "a": 204,
+      "b": 207,
+      "start": 95290,
+      "end": 96050
+    },
+    {
+      "a": 207,
+      "b": 209,
+      "start": 96050,
+      "end": 96785
+    },
+    {
+      "a": 209,
+      "b": 211,
+      "start": 97010,
+      "end": 97685
+    },
+    {
+      "a": 211,
+      "b": 214,
+      "start": 97890,
+      "end": 98670
+    },
+    {
+      "a": 214,
+      "b": 216,
+      "start": 98670,
+      "end": 99765
+    },
+    {
+      "a": 216,
+      "b": 218,
+      "start": 99830,
+      "end": 100885
+    },
+    {
+      "a": 218,
+      "b": 221,
+      "start": 101010,
+      "end": 102045
+    },
+    {
+      "a": 221,
+      "b": 223,
+      "start": 102210,
+      "end": 103525
+    }
+  ]
+}

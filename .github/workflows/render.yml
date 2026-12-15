@@ -2,6 +2,12 @@ name: AlienStudio
 on:
   workflow_dispatch:
     inputs:
+      episode:
+        description: Выпуск или все три новых выпуска
+        type: choice
+        required: true
+        default: '001'
+        options: ['001', '002', '003', '004', '002-004']
       mode:
         description: Выберите качество
         type: choice
@@ -15,9 +21,15 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
+    strategy:
+      fail-fast: false
+      matrix:
+        episode: ${{ fromJSON(inputs.episode == '002-004' && '["002","003","004"]' || format('["{0}"]', inputs.episode || '001')) }}
+    name: №${{ matrix.episode }} · ${{ inputs.mode }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
+      EPISODE: ${{ matrix.episode }}
       MODE: ${{ inputs.mode }}
     steps:
       - uses: actions/checkout@v6
@@ -27,18 +39,26 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - run: node ci/check.cjs
       - run: npm ci --include=optional --no-audit --no-fund
       - run: |
           if ! command -v ffprobe >/dev/null; then
             sudo apt-get update
             sudo apt-get install -y --no-install-recommends ffmpeg
           fi
-      - run: node ci/render.cjs "$MODE"
-      - uses: actions/upload-artifact@v4
+      - run: npm run check
+      - run: node ci/render.cjs "$MODE" "$EPISODE"
+      - if: matrix.episode == '001'
+        uses: actions/upload-artifact@v4
         with:
           name: AlienStudio-001-${{ inputs.mode }}
           path: out/*.mp4
           compression-level: 0
           retention-days: 1
+          if-no-files-found: error
+      - if: matrix.episode != '001'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: out/*.mp4
+          archive: false
+          retention-days: 7
           if-no-files-found: error

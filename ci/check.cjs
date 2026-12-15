@@ -28,4 +28,9 @@ function check(dir){
  }
 }
 check('');
+const {checkStory, ids} = require('./series.cjs');
+for(const id of ids){
+  const t = checkStory(id);
+  console.log(id, t.audio ? 'VASKO' : 'Без звука', t.frames, 'кадров,', t.pages.length, 'групп');
+}
 console.log('OK');
