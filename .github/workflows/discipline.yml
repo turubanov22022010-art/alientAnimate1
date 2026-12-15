@@ -1,0 +1,49 @@
+name: Discipline Remotion
+on:
+  push:
+    branches: [motion/discipline-render]
+    paths: ['discipline/**', '.github/workflows/discipline.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: discipline
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --include=optional --no-fund --no-audit
+      - run: npm test
+      - run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          npx remotion browser ensure
+      - run: npm run build
+      - run: |
+          bash finish.sh
+          for file in out/Discipline.mp4 out/Mobile.mp4 out/Preview.mp4; do
+            ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration "$file"
+            ffmpeg -v error -xerror -i "$file" -f null -
+          done
+          test "$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 out/Discipline.mp4)" = 1752
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Discipline-video
+          path: |
+            discipline/out/Discipline.mp4
+            discipline/out/Mobile.mp4
+            discipline/out/Preview.mp4
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0

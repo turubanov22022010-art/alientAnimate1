@@ -1,0 +1,523 @@
+[
+  {
+    "at": 0,
+    "words": [
+      "ТЫ ЗНАЕШЬ,",
+      "ПОЧЕМУ У ТЕБЯ"
+    ],
+    "beats": [
+      0,
+      13
+    ],
+    "art": "focus",
+    "layout": 0,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 32,
+    "words": [
+      "ДО СИХ ПОР",
+      "НИХУЯ",
+      "НЕ ПОЛУЧИЛОСЬ?"
+    ],
+    "beats": [
+      0,
+      18,
+      31
+    ],
+    "art": "tunnel",
+    "layout": 3,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 108,
+    "words": [
+      "ПОТОМУ ЧТО ТЫ",
+      "КАЖДЫЙ БОЖИЙ ДЕНЬ"
+    ],
+    "beats": [
+      0,
+      18
+    ],
+    "art": "split",
+    "layout": 1,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 164,
+    "words": [
+      "ПРЕДАЁШЬ",
+      "САМОГО СЕБЯ."
+    ],
+    "beats": [
+      0,
+      17
+    ],
+    "art": "split",
+    "layout": 2,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 218,
+    "words": [
+      "ВЕЧЕРОМ ТЫ РЕШИЛ",
+      "ВСТАТЬ В ШЕСТЬ."
+    ],
+    "beats": [
+      0,
+      28
+    ],
+    "art": "clock",
+    "layout": 0,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 279,
+    "words": [
+      "УТРОМ — ЕЩЁ",
+      "ПЯТЬ МИНУТОЧЕК."
+    ],
+    "beats": [
+      0,
+      25
+    ],
+    "art": "clock",
+    "layout": 4,
+    "style": "strip",
+    "variant": "snooze"
+  },
+  {
+    "at": 340,
+    "words": [
+      "ОБЕЩАЛ СЕБЕ",
+      "ПОЙТИ В ЗАЛ."
+    ],
+    "beats": [
+      0,
+      21
+    ],
+    "art": "lift",
+    "layout": 2,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 388,
+    "words": [
+      "НО СЕГОДНЯ,",
+      "БЛЯДЬ, УСТАЛ."
+    ],
+    "beats": [
+      0,
+      23
+    ],
+    "art": "lift",
+    "layout": 1,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 442,
+    "words": [
+      "РЕШИЛ ИЗМЕНИТЬ",
+      "СВОЮ ЖИЗНЬ."
+    ],
+    "beats": [
+      0,
+      22
+    ],
+    "art": "climb",
+    "layout": 3,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 494,
+    "words": [
+      "И ВОТ ТЫ УЖЕ",
+      "ТРЕТИЙ ЧАС"
+    ],
+    "beats": [
+      0,
+      22
+    ],
+    "art": "feed",
+    "layout": 1,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 541,
+    "words": [
+      "ЛИСТАЕШЬ ЭТУ",
+      "ЁБАНУЮ ЛЕНТУ!"
+    ],
+    "beats": [
+      0,
+      25
+    ],
+    "art": "feed",
+    "layout": 0,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 607,
+    "words": [
+      "И ЗНАЕШЬ, ЧТО САМОЕ",
+      "СТРАШНОЕ?"
+    ],
+    "beats": [
+      0,
+      26
+    ],
+    "art": "eye",
+    "layout": 4,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 665,
+    "words": [
+      "ТЫ НАСТОЛЬКО ПРИВЫК",
+      "НАРУШАТЬ"
+    ],
+    "beats": [
+      0,
+      28
+    ],
+    "art": "list",
+    "layout": 2,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 707,
+    "words": [
+      "СОБСТВЕННЫЕ",
+      "ОБЕЩАНИЯ,"
+    ],
+    "beats": [
+      0,
+      16
+    ],
+    "art": "list",
+    "layout": 1,
+    "style": "strip",
+    "variant": ""
+  },
+  {
+    "at": 756,
+    "words": [
+      "ЧТО УЖЕ ДАЖЕ",
+      "НЕ ЧУВСТВУЕШЬ"
+    ],
+    "beats": [
+      0,
+      19
+    ],
+    "art": "eye",
+    "layout": 0,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 791,
+    "words": [
+      "ЗА ЭТО",
+      "СТЫДА."
+    ],
+    "beats": [
+      0,
+      10
+    ],
+    "art": "eye",
+    "layout": 3,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 830,
+    "words": [
+      "А ТЕПЕРЬ ОТВЕТЬ МНЕ",
+      "НА ОДИН ВОПРОС."
+    ],
+    "beats": [
+      0,
+      26
+    ],
+    "art": "focus",
+    "layout": 4,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 891,
+    "words": [
+      "КАКОГО ХУЯ",
+      "ТЫ ЖДЁШЬ,"
+    ],
+    "beats": [
+      0,
+      22
+    ],
+    "art": "tunnel",
+    "layout": 2,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 934,
+    "words": [
+      "ЧТО КТО-ТО",
+      "ПОВЕРИТ В ТЕБЯ,"
+    ],
+    "beats": [
+      0,
+      21
+    ],
+    "art": "crowd",
+    "layout": 1,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 986,
+    "words": [
+      "ЕСЛИ ТЫ САМ",
+      "СВОЕМУ СЛОВУ"
+    ],
+    "beats": [
+      0,
+      21
+    ],
+    "art": "split",
+    "layout": 0,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1027,
+    "words": [
+      "НЕ ВЕРИШЬ?"
+    ],
+    "beats": [
+      0
+    ],
+    "art": "eye",
+    "layout": 3,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 1061,
+    "words": [
+      "ДУМАЕШЬ, ОДНАЖДЫ",
+      "ТЫ ПРОСНЁШЬСЯ"
+    ],
+    "beats": [
+      0,
+      27
+    ],
+    "art": "sun",
+    "layout": 1,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1109,
+    "words": [
+      "И ТЕБЕ ВДРУГ",
+      "ЗАХОЧЕТСЯ",
+      "ЕБАШИТЬ?"
+    ],
+    "beats": [
+      0,
+      16,
+      33
+    ],
+    "art": "sun",
+    "layout": 2,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 1168,
+    "words": [
+      "НЕ ЗАХОЧЕТСЯ."
+    ],
+    "beats": [
+      0
+    ],
+    "art": "eclipse",
+    "layout": 3,
+    "style": "strip",
+    "variant": ""
+  },
+  {
+    "at": 1202,
+    "words": [
+      "ТЕБЕ БУДЕТ",
+      "ЛЕНЬ."
+    ],
+    "beats": [
+      0,
+      16
+    ],
+    "art": "eclipse",
+    "layout": 0,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 1235,
+    "words": [
+      "ТЕБЕ БУДЕТ",
+      "ТЯЖЕЛО."
+    ],
+    "beats": [
+      0,
+      17
+    ],
+    "art": "lift",
+    "layout": 4,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1275,
+    "words": [
+      "У ТЕБЯ ВСЕГДА",
+      "НАЙДЁТСЯ"
+    ],
+    "beats": [
+      0,
+      26
+    ],
+    "art": "bars",
+    "layout": 1,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1320,
+    "words": [
+      "ТЫСЯЧА",
+      "ЁБАНЫХ ПРИЧИН!"
+    ],
+    "beats": [
+      0,
+      18
+    ],
+    "art": "bars",
+    "layout": 2,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 1381,
+    "words": [
+      "И ВОТ ИМЕННО",
+      "В ЭТОТ МОМЕНТ"
+    ],
+    "beats": [
+      0,
+      27
+    ],
+    "art": "clock",
+    "layout": 0,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1432,
+    "words": [
+      "РЕШАЕТСЯ,",
+      "КЕМ ТЫ СТАНЕШЬ."
+    ],
+    "beats": [
+      0,
+      22
+    ],
+    "art": "climb",
+    "layout": 4,
+    "style": "strip",
+    "variant": ""
+  },
+  {
+    "at": 1490,
+    "words": [
+      "ПОЭТОМУ ХВАТИТ",
+      "ИСКАТЬ МОТИВАЦИЮ."
+    ],
+    "beats": [
+      0,
+      26
+    ],
+    "art": "tunnel",
+    "layout": 1,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1554,
+    "words": [
+      "ЗАКРОЙ",
+      "ЭТОТ РОЛИК."
+    ],
+    "beats": [
+      0,
+      15
+    ],
+    "art": "feed",
+    "layout": 2,
+    "style": "strip",
+    "variant": "close"
+  },
+  {
+    "at": 1594,
+    "words": [
+      "ВСТАНЬ!"
+    ],
+    "beats": [
+      0
+    ],
+    "art": "up",
+    "layout": 3,
+    "style": "accent",
+    "variant": ""
+  },
+  {
+    "at": 1623,
+    "words": [
+      "И СДЕЛАЙ ТО,",
+      "ЧТО ТЫ, СУКА,"
+    ],
+    "beats": [
+      0,
+      27
+    ],
+    "art": "up",
+    "layout": 0,
+    "style": "plain",
+    "variant": ""
+  },
+  {
+    "at": 1684,
+    "words": [
+      "СЕБЕ ОБЕЩАЛ!"
+    ],
+    "beats": [
+      0
+    ],
+    "art": "climb",
+    "layout": 4,
+    "style": "accent",
+    "variant": ""
+  }
+]
