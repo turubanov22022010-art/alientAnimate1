@@ -1,0 +1,32 @@
+name: Motion Lab
+on:
+  push:
+    branches: [studio/infrastructure-v1]
+    paths: ['studio/src/**','studio/package*.json','studio/sound.py','.github/workflows/studio.yml']
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --no-audit --no-fund && npm test
+      - run: python3 sound.py && npx remotion browser ensure
+      - run: npx remotion render Baseline out/baseline.mp4 --scale=0.5 --concurrency=2
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Showcase
+          path: studio/out/*.mp4
+          retention-days: 7
+          if-no-files-found: error

@@ -1,0 +1,37 @@
+{
+  "name": "motion-design-showcase",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "build": "remotion render Showcase out/master.mp4 --concurrency=2",
+    "check": "tsc --noEmit",
+    "test": "npm run check"
+  },
+  "dependencies": {
+    "@fontsource/oswald": "5.3.1",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.550",
+    "@remotion/lottie": "4.0.550",
+    "@remotion/motion-blur": "4.0.550",
+    "@remotion/noise": "4.0.550",
+    "@remotion/paths": "4.0.550",
+    "@remotion/shapes": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "@types/d3": "7.4.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "d3": "7.9.2",
+    "gsap": "3.15.1",
+    "lucide-react": "1.92.0",
+    "prettier": "3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0",
+    "typescript": "5.9.3",
+    "esbuild": "0.28.1",
+    "d3-scale": "4.0.3"
+  }
+}
