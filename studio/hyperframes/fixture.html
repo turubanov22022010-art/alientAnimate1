@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>HyperFrames smoke test</title>
+<script src="gsap.min.js"></script>
+<style>
+body { margin:0;background:#071122 }
+main { position:relative;width:320px;height:180px;overflow:hidden }
+#pulse { position:absolute;left:34px;top:63px;width:54px;height:54px;
+border:3px solid #83fafa;box-sizing:border-box;border-radius:14px;
+background:linear-gradient(140deg,#59e4ee,#4839bc);box-shadow:0 0 22px #00c6ff99 }
+</style></head><body>
+<main data-composition-id="smoke" data-width="320" data-height="180" data-duration="1" data-start="0">
+  <div class="clip" id="stage" data-start="0" data-duration="1" data-track-index="0"><span id="pulse"></span></div>
+</main>
+<script>
+window.__timelines = {smoke: gsap.timeline({paused:true})
+  .to('#pulse',{x:198,rotation:180,ease:'power1.inOut',duration:0.96})};
+</script>
+</body></html>
