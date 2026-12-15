@@ -98,7 +98,7 @@ function Services({f,v,q,span,run}){
         <Dot r={121} c="none" stroke={M} strokeDasharray="3 7"/>
         <G s={.78} y={56}><Civic f={f}/></G>
       </G>
-      <G o={1-local}>
+      <G o={1-local} y={-81*local}>
         <G y={-191} o={1-v(5)}>
           <G x={-63} r={-7}><Paper w={119} h={137}><Type c={V} y={17} z={63}>§</Type></Paper></G>
           <G x={60} r={6}><Paper w={121} h={137}>
@@ -216,7 +216,7 @@ function Works({f,v,q,span,run}){
       </G>
       <G s={1-make}><Title c={cream} y={170} z={41}>Чертёж</Title></G>
     </G>
-    <G x={266} y={405+464*(1-paper)} r={-8+5*paper} s={paper}>
+    <G x={266} y={405+226*(1-paper)} r={-8+5*paper} s={paper}>
       <Paper w={340} h={416}>
         <Type c={N} y={-133} z={34}>ОТЧЁТ</Type>
         <G y={-67} s={.87}><MiniBridge/></G>

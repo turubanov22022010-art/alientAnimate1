@@ -39,7 +39,7 @@ function Brand({id,f,light,progress}){
 
 const layouts=new Map();
 export function captionLayout(words){
-  const key=words.map(w=>w.text).join(' ');
+  const key=JSON.stringify(words.map(w=>[w.text,w.startMs,w.endMs]));
   if(layouts.has(key)) return layouts.get(key);
   const width=row=>measure(row.map(w=>w.text).join(' '),30);
   let rows=[words];

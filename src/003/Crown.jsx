@@ -58,7 +58,7 @@ function Request({f,v,q,span,p}){
         <Mug f={f} color={[P,M,O][i]} hot={i===2?0:.84} c={V} flip={i===0}/>
       </G>)}
     </G>
-    <G x={265} y={476+670*(1-fridge)} o={fridge}>
+    <G x={265} y={427+670*(1-fridge)} o={fridge} s={.82}>
       <Shadow y={244} w={231} h={36}/>
       <Box x={-197} y={-332} w={394} h={627} c={N} stroke={N} r={42}/>
       <Box x={-196} y={-342} w={383} h={202} c={fill('seafoam')} r={35} stroke={N} strokeWidth="3"/>
@@ -76,7 +76,7 @@ function Request({f,v,q,span,p}){
           <Dot y={-150} r={17} c={fill('cherry')} stroke={N} strokeWidth="2"/>
         </Paper>
       </G>
-      <G y={151} x={98} r={6} s={q(7)}>
+      <G y={181} x={93} r={6} s={q(7)}>
         <Tag c={N} fg={A} w={182} h={80} z={44}>{'21:00'}</Tag>
         <Spark f={f} x={-80} y={-35} r={16}/>
       </G>
@@ -244,7 +244,7 @@ function Tea({f,v,q,span,at}){
     <Table y={524}/>
     <G x={261-563*move} y={436}>
       <G y={-2*Math.cos(f*.9)}><Sewing f={f}/></G>
-      <G y={-211}>
+      <G y={-211} o={1-v(5,12)}>
         {['Магазин','Чат','Фасон'].map((text,i)=><G key={i} x={(i-1)*143} s={q(2+i)}>
           <Dot r={55} c={cream} stroke={N} strokeWidth="3"/>
           {i===0?<G><Box x={-28} y={-12} w={56} h={41} c={O} stroke={N} r={2}/><Box x={-17} y={7} w={16} h={22} c={V} r={1}/>
@@ -253,7 +253,6 @@ function Tea({f,v,q,span,at}){
           <G x={37} y={37} s={q(2+i,16,13)}><Dot r={16} c={Jade}/><Line d="M-7 -1L-1 6L8 -5" w={4} c={cream}/></G>
         </G>)}
       </G>
-      
     </G>
     <G x={252+563*(1-move)} y={462}>
       <G s={1.88}><Mug f={f} hot={.7+.3*steam} c={V} color={fill('seafoam')}/></G>

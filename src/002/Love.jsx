@@ -188,11 +188,11 @@ function Folder({f,v,q,p,span}){
       <path d="M-178 141V-138Q-178 -154 -163 -154H-58L-26 -127H159Q178 -127 178 -107V143Z" fill={fill('wood')} stroke={N} strokeWidth="4"/>
       <G y={-63+68*close} r={8-8*close}>
         <Paper w={294} h={222}>
-          <Type y={-54} c={N} z={26}>ДЕЛО №002</Type>
+          <Type y={-64} c={N} z={26}>ДЕЛО №002</Type>
           <G s={.5} y={-2}><Heart f={f}/></G>
         </Paper>
       </G>
-      <G y={-11-105*rise} r={13*rise} x={61*rise}>
+      <G y={28-144*rise} r={13*rise} x={61*rise}>
         <Box x={-101} y={-105} w={202} h={154} c={M} stroke={N} strokeWidth="3"/>
         <Type y={-64} z={26} c={N}>БИЛЕТ</Type>
         <Line d="M-99 -43H95" w={2} strokeDasharray="5 7"/>
@@ -244,7 +244,7 @@ function Gift({f,span,v,q,at,run}){
       <Box x={-264} y={209} w={563} h={92} r={0} c={fill('wood')}/>
       <Plant f={f} x={182} y={161} s={.99}/>
     </G>
-    <G x={209+51*open} y={482-260*open} s={toBag*(.97+open*.74)} o={1-open}>
+    <G x={209+51*open} y={482-119*open} s={toBag*(.97+open*.39)} o={1-open}>
       <Bag f={f}/>
     </G>
     <G o={open*(1-kitchen)}>
