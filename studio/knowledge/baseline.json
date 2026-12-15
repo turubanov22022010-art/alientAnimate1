@@ -1,0 +1,130 @@
+{
+  "media": [
+    360,
+    640,
+    30.0,
+    360
+  ],
+  "palette": [
+    "#101030",
+    "#103030",
+    "#301030",
+    "#103050",
+    "#f0f0f0",
+    "#70b0b0"
+  ],
+  "motion": 3.46,
+  "edges": 0.07,
+  "center": [
+    0.495,
+    0.52
+  ],
+  "possibleCuts": [],
+  "lowMotion": [
+    0.17
+  ],
+  "possibleZoom": [],
+  "panPixels": [
+    0.03,
+    0.02
+  ],
+  "ocr": [
+    {
+      "t": 0.0,
+      "words": [
+        {
+          "text": "/",
+          "height": 0.008
+        },
+        {
+          "text": "PULSE",
+          "height": 0.097
+        },
+        {
+          "text": "PARTICLE",
+          "height": 0.009
+        },
+        {
+          "text": "FIELD",
+          "height": 0.009
+        }
+      ]
+    },
+    {
+      "t": 2.0,
+      "words": [
+        {
+          "text": "/",
+          "height": 0.008
+        },
+        {
+          "text": "PULSE",
+          "height": 0.097
+        },
+        {
+          "text": "PARTICLE",
+          "height": 0.009
+        },
+        {
+          "text": "FIELD",
+          "height": 0.009
+        }
+      ]
+    },
+    {
+      "t": 4.0,
+      "words": [
+        {
+          "text": "/",
+          "height": 0.011
+        },
+        {
+          "text": "ORBIT",
+          "height": 0.097
+        },
+        {
+          "text": "PHASE",
+          "height": 0.009
+        }
+      ]
+    },
+    {
+      "t": 6.0,
+      "words": [
+        {
+          "text": "TEMPO",
+          "height": 0.095
+        }
+      ]
+    },
+    {
+      "t": 8.0,
+      "words": [
+        {
+          "text": "TEMPO",
+          "height": 0.095
+        }
+      ]
+    },
+    {
+      "t": 10.0,
+      "words": [
+        {
+          "text": "/",
+          "height": 0.009
+        },
+        {
+          "text": "FORM",
+          "height": 0.097
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Проверить оригинальность, попадание в смысл и контраст каждого титра вручную.",
+    "В тихих интервалах проверить паузу, попробовать медленный наезд и второй план."
+  ],
+  "peak": 0.563,
+  "estimatedBPM": 120.0,
+  "onsetDistanceMs": 20
+}

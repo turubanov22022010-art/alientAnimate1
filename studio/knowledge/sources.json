@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://github.com/remotion-dev/remotion",
+      "license": "NOASSERTION",
+      "pushed": "2026-12-14T18:16:39Z",
+      "archived": false,
+      "description": "🎥      Make videos programmatically with React"
+    },
+    {
+      "url": "https://github.com/greensock/GSAP",
+      "license": null,
+      "pushed": "2026-11-04T00:56:41Z",
+      "archived": false,
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin."
+    },
+    {
+      "url": "https://github.com/mrdoob/three.js",
+      "license": "MIT",
+      "pushed": "2026-12-15T03:18:04Z",
+      "archived": false,
+      "description": "JavaScript 3D Library."
+    },
+    {
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "license": "MIT",
+      "pushed": "2026-12-08T15:33:10Z",
+      "archived": false,
+      "description": "🇨🇭 A React renderer for Three.js"
+    },
+    {
+      "url": "https://github.com/blender/blender",
+      "license": "NOASSERTION",
+      "pushed": "2026-12-15T08:25:50Z",
+      "archived": false,
+      "description": "Official mirror of Blender"
+    },
+    {
+      "url": "https://github.com/pixijs/pixijs",
+      "license": "MIT",
+      "pushed": "2026-12-14T23:46:22Z",
+      "archived": false,
+      "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer."
+    },
+    {
+      "url": "https://github.com/rive-app/rive-wasm",
+      "license": "MIT",
+      "pushed": "2026-12-15T05:14:22Z",
+      "archived": false,
+      "description": "Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI."
+    },
+    {
+      "url": "https://github.com/airbnb/lottie-web",
+      "license": "MIT",
+      "pushed": "2025-09-01T09:01:31Z",
+      "archived": false,
+      "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/"
+    },
+    {
+      "url": "https://github.com/ManimCommunity/manim",
+      "license": "MIT",
+      "pushed": "2026-12-13T12:14:15Z",
+      "archived": false,
+      "description": "A community-maintained Python framework for creating mathematical animations. "
+    },
+    {
+      "url": "https://github.com/d3/d3",
+      "license": "ISC",
+      "pushed": "2026-12-12T15:56:38Z",
+      "archived": false,
+      "description": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:"
+    },
+    {
+      "url": "https://github.com/patriciogonzalezvivo/lygia",
+      "license": "NOASSERTION",
+      "pushed": "2026-10-24T14:58:43Z",
+      "archived": false,
+      "description": "LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility"
+    },
+    {
+      "url": "https://github.com/processing/p5.js",
+      "license": "LGPL-2.1",
+      "pushed": "2026-12-14T00:30:46Z",
+      "archived": false,
+      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org"
+    },
+    {
+      "url": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-15T01:25:29Z",
+      "archived": false,
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. "
+    },
+    {
+      "url": "https://github.com/browserbase/stagehand",
+      "license": "MIT",
+      "pushed": "2026-12-15T06:39:38Z",
+      "archived": false,
+      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more."
+    },
+    {
+      "url": "https://github.com/upstash/context7",
+      "license": "MIT",
+      "pushed": "2026-12-15T06:50:34Z",
+      "archived": false,
+      "description": "Context7 Platform -- Up-to-date docs for AI agents"
+    },
+    {
+      "url": "https://github.com/firecrawl/firecrawl",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-15T06:23:06Z",
+      "archived": false,
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "license": "MIT",
+      "pushed": "2026-12-13T04:53:52Z",
+      "archived": false,
+      "description": "Exa MCP for web search and web crawling!"
+    },
+    {
+      "url": "https://github.com/apify/apify-mcp-server",
+      "license": "MIT",
+      "pushed": "2026-12-14T13:29:11Z",
+      "archived": false,
+      "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store."
+    },
+    {
+      "url": "https://github.com/opencv/opencv",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-15T08:38:16Z",
+      "archived": false,
+      "description": "Open Source Computer Vision Library"
+    },
+    {
+      "url": "https://github.com/Breakthrough/PySceneDetect",
+      "license": "BSD-3-Clause",
+      "pushed": "2026-12-05T20:04:25Z",
+      "archived": false,
+      "description": ":movie_camera: Python and OpenCV-based scene cut/transition detection program & library."
+    },
+    {
+      "url": "https://github.com/m-bain/whisperX",
+      "license": "BSD-2-Clause",
+      "pushed": "2026-11-21T12:32:21Z",
+      "archived": false,
+      "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)"
+    },
+    {
+      "url": "https://github.com/librosa/librosa",
+      "license": "ISC",
+      "pushed": "2026-12-14T21:42:17Z",
+      "archived": false,
+      "description": "Python library for audio and music analysis"
+    },
+    {
+      "url": "https://github.com/software-mansion/react-native-reanimated",
+      "license": "MIT",
+      "pushed": "2026-12-15T08:00:18Z",
+      "archived": false,
+      "description": "React Native's Animated library reimplemented"
+    },
+    {
+      "url": "pmndrs/rapier",
+      "error": "unavailable"
+    },
+    {
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-14T10:34:50Z",
+      "archived": false,
+      "description": "Playwright MCP server"
+    },
+    {
+      "url": "https://www.remotion.dev/docs/license.md",
+      "excerpt": "--- image: https://remotion.media/docs/generated/articles-docs-license.png id: license title: License and terms sidebar_label: License and terms crumb: 'Overview' description: Remotion licensing, pricing, terms, telemetry, and frequently asked questions. --- Everything about using Remotion commercially: licensing, pricing, terms, telemetry, and frequently as",
+      "signals": [
+        "ion.dev/docs/license/pricing.md) — Free license eligibility, company and enterprise pricing - [Enterprise License](https://www.",
+        "cs/license/enterprise.md) - [Which license is needed?](https://www.remotion.dev/license/quiz) — Answer a few questions to fin"
+      ]
+    },
+    {
+      "url": "https://www.remotion.dev/docs/lambda",
+      "excerpt": " @remotion/lambda | Remotion Skip to main content Brand design system Download brand assets (.zip) Docs API Products Plugins Player Lambda Editor Starter Timeline Convert Resources Elements Effects LUTs Templates Prompts Learn Resources Test media Blog Showcase Support Commercial License + Pricing Dashboard Store Success Stories Experts About us Investors Co",
+      "signals": []
+    },
+    {
+      "url": "https://developers.google.com/youtube/v3/docs/search/list",
+      "excerpt": " Method: search.list &nbsp;|&nbsp; YouTube Data API &nbsp;|&nbsp; Google for Developers Skip to main content YouTube Home Data API APIs &amp; services Overview All APIs and services Authentication Players and widgets IFrame Player API iOS Helper Library Player Parameters YouTube Subscribe Buttons YouTube Playables Data and reporting APIs YouTube Data API You",
+      "signals": []
+    },
+    {
+      "url": "https://developers.tiktok.com/doc/research-api-get-started",
+      "excerpt": " Getting Started - Research API | TikTok for Developers Products Docs Support Blog Get started Developer Docs Research &amp; Insights / ... / Getting Started - Research API EN Search ⌘ K Research &amp; Insights Overview Research Tools About Research Tools Getting Started - Research API Getting Started - VCE Frequently Asked Questions Codebook API Reference V",
+      "signals": []
+    },
+    {
+      "url": "https://developers.facebook.com/docs/instagram-platform/",
+      "excerpt": "# Instagram Platform The Instagram Platform provides APIs and sharing tools that you can use to help app users manage their Instagram presence and interact with end users. ## Instagram API with Unified Login The [Instagram API with Unified Login](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login) lets your busi",
+      "signals": []
+    },
+    {
+      "url": "https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps",
+      "excerpt": " Create speech with timing | ElevenLabs Documentation deprecated and will be removed on January 31, 2027 , and `eleven_text_to_sound_v2` on March 1, 2027 . Please upgrade to a newer model to avoid service disruptions.\"> {var f=Object.create;var i=Object.defineProperty;var _=Object.getOwnPropertyDescriptor;var v=Object.getOwnPropertyNames;var M=Object.getProt",
+      "signals": [
+        "coded_audio_string &quot; , &quot; alignment &quot; : { &quot; characters &quot; : [ &quot; H &quot; , &quot; e &quot; , &qu",
+        " 0.4 , 0.5 ] } , &quot; normalized_alignment &quot; : { &quot; characters &quot; : [ &quot; H &quot; , &quot; e &quot; , &qu",
+        "4 string Base64 encoded audio data alignment object or null Optional Timestamp information for each character in the origina"
+      ]
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/video-understanding",
+      "excerpt": "> ## AI Agent Context > - Full documentation index: https://aistudio.google.com/llms.txt > - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev > - Coding agent skills & setup guide: https://aistudio.google.com/docs/coding-agents.md > - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md #",
+      "signals": []
+    },
+    {
+      "url": "https://developer.vimeo.com/api/reference/videos",
+      "excerpt": " Vimeo ",
+      "signals": []
+    },
+    {
+      "url": "https://docs.blender.org/api/current/",
+      "error": "unavailable"
+    },
+    {
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "excerpt": " FFmpeg Filters Documentation FFmpeg About News Download Documentation Community Code of Conduct Mailing Lists IRC Forums Bug Reports Wiki Conferences Developers Source Code Contribute FATE Code Coverage Funding through SPI More Donate Sponsors Hire Developers Contact Security Legal FFmpeg Filters Documentation Table of Contents 1 Description 2 Filtering Int",
+      "signals": [
+        " rubberband 8.104.1 Commands 8.105 sidechaincompress 8.105.1 Commands 8.105.2 Examples 8.106 sidechaingate 8.106.1 Commands 8.107 si",
+        "and is : &quot; pitch &quot; 8.105 sidechaincompress # TOC This filter acts like normal compressor but has the ability to compress d",
+        "ot;[1:a]asplit=2[sc][mix];[0:a][sc]sidechaincompress[compr];[compr][mix]amerge&quot; 8.106 sidechaingate # TOC A sidechain gate acts"
+      ]
+    },
+    {
+      "url": "https://www.scenedetect.com/docs/latest/",
+      "excerpt": " PySceneDetect Reference Manual &#8212; PySceneDetect 0.7.4 documentation &larr; scenedetect.com / CLI Reference Python API Examples Documentation version: v0.7.4 v0.7.4 (latest) dev (head) v0.7.3 v0.7.2 v0.7.1 v0.7 v0.6.7 (legacy) All versions &rarr; Switch to dark theme Switch to light theme GitHub PySceneDetect Reference Manual ¶ PySceneDetect finds scene",
+      "signals": []
+    },
+    {
+      "url": "https://docs.browserbase.com/",
+      "excerpt": " Introducing Browserbase - Browserbase Documentation Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Browserbase Documentation home page Search... ⌘ K Welcome Home Overview ",
+      "signals": []
+    },
+    {
+      "url": "https://modal.com/docs",
+      "excerpt": " Modal Documentation Guide Examples Reference Releases Search documentation / Log in Sign up Modal Documentation Modal provides a serverless cloud for engineers and researchers who want to build compute-intensive applications without thinking about infrastructure. Run generative AI models, large-scale batch workflows, job queues, and more, all faster than ev",
+      "signals": []
+    },
+    {
+      "url": "https://docs.runpod.io/",
+      "excerpt": " Welcome to Runpod - Runpod Documentation Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Runpod Documentation home page Search... ⌘ K Get started Welcome Quickstart Choose a workflow Concepts Credentials Early access NEW Agents and skills Ag",
+      "signals": []
+    },
+    {
+      "url": "https://fal.ai/docs",
+      "excerpt": " fal Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Contact support fal home page Search... ⌘ K Status Community Blog Overview Why fal? Quick Start Setting Up Acc",
+      "signals": []
+    },
+    {
+      "url": "https://replicate.com/docs",
+      "excerpt": " Documentation – Replicate Docs Docs Get started Collapse sidebar Run a model from Node.js Run a model from Google Colab Run a model from Python Fine-tune an image model Deploy a custom model Guides Run models Build a website with vinext Build a website with Next.js Build a Discord bot with Python Build an app with SwiftUI Make art with Stable Diffusion Upsc",
+      "signals": []
+    }
+  ]
+}
