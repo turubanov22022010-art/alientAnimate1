@@ -32,7 +32,7 @@ function Episode(){
  <Sequence name="Договор" from={3015} durationInFrames={198}><Panel i={9}><Contract/></Panel></Sequence>
  <Sequence name="Песочные часы" from={3213} durationInFrames={501}><Panel i={10}><End/></Panel></Sequence>
  <Sequence name="Субтитры"><Subs/></Sequence>
- <Html5Audio name="Фонограмма" src={staticFile('001/mix.wav')}/>
+ <Html5Audio name="Dmitri" src={staticFile('001/voice/Dmitri-natural.wav')}/>
  </>}</AbsoluteFill>
 }
 const Root=()=> <><Composition id="Observation001Preview" component={Episode} width={540} height={960} durationInFrames={3714} fps={30}/><Composition id="Observation001" component={Episode} width={1080} height={1920} durationInFrames={3714} fps={30}/></>;
