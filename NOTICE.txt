@@ -1,0 +1,8 @@
+AdPause 1.1 is free software under GPL-3.0. No warranty. Source and build instructions accompany the APK.
+Includes FFmpeg and FFmpegKit binaries distributed as com.moizhassan.ffmpeg:ffmpeg-kit-16kb:6.1.1, with GPL enabled, and com.arthenica smart-exception-java/common 0.2.1.
+https://github.com/moizhassankh/ffmpeg-kit-android-16KB
+https://github.com/arthenica/ffmpeg-kit
+https://github.com/arthenica/smart-exception
+https://ffmpeg.org
+https://github.com/cisco/openh264
+Copyright remains with the respective authors. See LICENSE for GPLv3.
