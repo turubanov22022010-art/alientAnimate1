@@ -5,3 +5,26 @@ PASS preview
 PASS 83 860 [300, 600] 1 0
 PASS 7 255 [105] 0 0
 PASS 9 315 [135] 1 1
+
+4s 30.000/30.000 odd export: 45 ad frames, missing=0, spill=0
+4s 30.000/30.000 odd preview: 45 ad frames, missing=0, spill=0
+4s 30.000/30.000 even export: 45 ad frames, missing=0, spill=0
+4s 30.000/30.000 even preview: 45 ad frames, missing=0, spill=0
+4s 60.000/30.000 even export: 90 ad frames, missing=0, spill=0
+4s 60.000/30.000 even preview: 45 ad frames, missing=0, spill=0
+4s 30.000/60.000 odd export: 45 ad frames, missing=0, spill=0
+4s 30.000/60.000 odd preview: 45 ad frames, missing=0, spill=0
+4s 60.000/30.000  export: 90 ad frames, missing=0, spill=0
+4s 60.000/30.000  preview: 45 ad frames, missing=0, spill=0
+4s 30.000/60.000  export: 45 ad frames, missing=0, spill=0
+4s 30.000/60.000  preview: 45 ad frames, missing=0, spill=0
+4s 59.940/23.976 vfr export: 90 ad frames, missing=0, spill=0
+4s 59.940/23.976 vfr preview: 45 ad frames, missing=0, spill=0
+4s 30.000/25.000 vfr export: 45 ad frames, missing=0, spill=0
+4s 30.000/25.000 vfr preview: 45 ad frames, missing=0, spill=0
+4s 25.000/24.000  export: 38 ad frames, missing=0, spill=0
+4s 25.000/24.000  preview: 38 ad frames, missing=0, spill=0
+4s 29.970/15.000  export: 45 ad frames, missing=0, spill=0
+4s 29.970/15.000  preview: 45 ad frames, missing=0, spill=0
+81s 30.000/15.000  export: 90 ad frames, missing=0, spill=0
+81s 30.000/15.000  preview: 45 ad frames, missing=0, spill=0

@@ -204,6 +204,14 @@ public class Main extends Activity {
   tol=slider(panes[1],"Удаление фона",1,65,29,1);feather=slider(panes[1],"Мягкость краёв",1,30,7,2);
   TextView reset=btn("Сбросить цвет и края",glass,blue,v->{pos.key=0x00ff00;pos.tolerance=29;pos.feather=7;preview.picking=false;preview.key();sync();});glyph(reset,"reset",blue,17);addView(panes[1],reset,-1,0);
   frame=slider(panes[2],"Кадр рекламы",0,99,15,3);addView(panes[2],text("Для настройки фона и положения. В ролик попадёт вся реклама.",13,muted,false),-1,2);
+  addView(settings,new View(this),10,0);divider(settings,3);
+  Switch software=new Switch(this);software.setText("Совместимый экспорт");software.setTextColor(ink);software.setTextSize(15);
+  software.setMinHeight(dp(46));software.setSwitchPadding(dp(8));inset(software,4,0);
+  software.setChecked(prefs.getBoolean("software",false));
+  software.setOnCheckedChangeListener((b,on)->prefs.edit().putBoolean("software",on).apply());
+  addView(settings,software,-1,4);controls.add(software);
+  TextView info=text("Если MP4 мигает, включите этот режим. Экспорт без ускорения займёт больше времени.",13,muted,false);
+  inset(info,4,2);addView(settings,info,-1,0);
   showTab(0);
  }
  void timing(LinearLayout group,boolean two){
@@ -255,7 +263,7 @@ public class Main extends Activity {
   for(int i=0;i<3;i++){addView(b,text(titles[i],17,ink,true),-1,12);TextView tip=text(tips[i],15,muted,false);tip.setLineSpacing(0,1.12f);addView(b,tip,-1,6);}
   timing(b,false);timing(b,true);
   addView(b,text("Время считается по исходнику. Картинка и звук встают на паузу. Для длинного видео нажмите на время в редакторе, чтобы сменить кадр вставки.",14,muted,false),-1,8);
-  addView(b,text("AdPause 1.1   ·   FFmpegKit 6.1.1   ·   GPLv3",12,muted,false),-1,19);panel("Как это работает",b);
+  addView(b,text("AdPause 1.2   ·   FFmpegKit 6.1.1   ·   GPLv3",12,muted,false),-1,19);panel("Как это работает",b);
  }
  void files(){
   if(queue.isEmpty()){choose(1);return;}

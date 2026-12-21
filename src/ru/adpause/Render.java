@@ -71,9 +71,9 @@ public class Render extends Service {
   if(msg.contains("ENOSPC")||msg.contains("No space"))return "Не хватает места на устройстве";
   return msg.substring(0,Math.min(220,msg.length()));
  }
- static void encode(File movie,File ad,File out,Engine.Clip m,Engine.Clip a,Engine.Layout layout,boolean preview,int which)throws Exception{
+ static void encode(File movie,File ad,File out,Engine.Clip m,Engine.Clip a,Engine.Layout layout,boolean preview,int which,boolean software)throws Exception{
   String bad="";
-  for(boolean hw:new boolean[]{true,false}){
+  for(boolean hw:software?new boolean[]{false}:new boolean[]{true,false}){
    if(cancel)throw new InterruptedIOException();
    String[] args=Engine.args(movie.getPath(),ad.getPath(),out.getPath(),m,a,layout,preview,hw,which);
    FFmpegSession ses=FFmpegKit.executeWithArguments(args);
@@ -120,6 +120,8 @@ public class Render extends Service {
   ArrayList<Uri> batch=new ArrayList<>(queue);
   Engine.Layout frozen=pos.copy();boolean test=intent.getBooleanExtra("test",false);
   int marker=which;
+  boolean software=getSharedPreferences("project",0).getBoolean("software",false);
+  pct=-1;status="Проверяю кадры рекламы…";
   if(test){batch.clear();batch.add(queue.get(selected));}
   worker.execute(()->{
    PowerManager.WakeLock lock=getSystemService(PowerManager.class).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK,"AdPause:render");
@@ -127,6 +129,13 @@ public class Render extends Service {
    try{
     lock.acquire(6*3600000L);
     File ad=advert(this);Engine.Clip a=probe(ad);
+    File matte=new File(getCacheDir(),"ad-matte.raw");
+    try{
+     if(!cancel && ReturnCode.isSuccess(FFmpegKit.executeWithArguments(Engine.matteArgs(ad.getPath(),matte.getPath(),frozen)).getReturnCode())){
+      a.skipBlanks=Engine.blankFilter(matte);
+     }
+    }catch(IOException ignored){ /* Optional check. Keep all frames if unavailable. */ }
+    finally{matte.delete();}
     for(int i=0;i<batch.size()&&!cancel;i++){
      Uri u=batch.get(i);String title=name(this,u);
      try{
@@ -140,7 +149,7 @@ public class Render extends Service {
         at[0]=SystemClock.elapsedRealtime();nm.notify(112,notice());
        }
       });
-      encode(temp,ad,out,m,a,frozen,test,marker);
+      encode(temp,ad,out,m,a,frozen,test,marker,software);
       if(cancel)break;
       if(test)play=out;else last=save(this,out,title);
       done++;
