@@ -1,0 +1,14 @@
+90 1824 60.8
+0
+10
+20
+30
+40
+50
+60
+70
+80
+{'streams': [{'codec_name': 'h264', 'width': 720, 'height': 1280, 'r_frame_rate': '30/1', 'duration': '60.800000', 'nb_frames': '1824'}, {'codec_name': 'aac', 'sample_rate': '48000', 'channels': 2, 'r_frame_rate': '0/0', 'duration': '60.800000', 'nb_frames': '2851'}], 'black': [], 'still': 4, 'loop': 1.1000347222222222, 'count': 1824}
+{'streams': [{'codec_name': 'h264', 'width': 720, 'height': 1280, 'r_frame_rate': '30/1', 'duration': '60.800000', 'nb_frames': '1824'}, {'codec_name': 'aac', 'sample_rate': '48000', 'channels': 2, 'r_frame_rate': '0/0', 'duration': '60.800000', 'nb_frames': '2851'}], 'black': [], 'still': 4, 'loop': 1.1000347222222222, 'count': 1824}
+62d1b573daaa04d09dc94a5cc8c5f16f834075b28944fe18b185896796f2fd6a  build/board.jpg
+62d1b573daaa04d09dc94a5cc8c5f16f834075b28944fe18b185896796f2fd6a  FourPixels/build/board.jpg

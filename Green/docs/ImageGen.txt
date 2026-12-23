@@ -1,0 +1,12 @@
+Square 1:1 black sprite sheet of EXACTLY NINE separate independent finely detailed luminous silver-white engravings. Exactly THREE equal rows with THREE objects in each, all nine cells on a solid pure BLACK background. No visible grid lines. Each engraving entirely fits INSIDE its own equal square, with 8 percent empty black margins on ALL four sides of each drawing. Each object isolated. NO frames, letters, words, borders, numbers or captions. All illustrations highly realistic late nineteenth century copperplate engravings, brilliant white highlights, dense intricate lines, banknote stippling giving sculptural volume, intense contrast. White ink on jet black. No color. Follow this exact list from left to right top to bottom.
+
+Example subjects inferred from art0.png. Replace with your own nine subjects.
+1. Extreme close up of one alert human eye with engraved eyelids and eyebrow.
+2. Antique bellows photograph camera on its own base, three-quarter view.
+3. Magnifying glass in a silver setting, handle pointing toward lower left.
+4. Marble bust of a curly-haired Greek man covering his face with both hands.
+5. Front view of a riveted ship bulkhead hatch and central handwheel.
+6. Vintage silver pocket watch with a winding crown, face tilted slightly.
+7. Isolated rural house surrounded by trees, vignette fading to black.
+8. Symmetrical open laurel wreath, detailed leaves, empty centre.
+9. Antique terrestrial globe on a short stand, continents with delicate hatching.

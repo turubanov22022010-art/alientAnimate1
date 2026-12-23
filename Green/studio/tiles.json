@@ -1,0 +1,218 @@
+[
+  {
+    "id": 0,
+    "title": "глаз",
+    "sheet": "art0.png",
+    "row": 1,
+    "column": 1,
+    "file": "studio/tiles/0.png"
+  },
+  {
+    "id": 1,
+    "title": "фотоаппарат",
+    "sheet": "art0.png",
+    "row": 1,
+    "column": 2,
+    "file": "studio/tiles/1.png"
+  },
+  {
+    "id": 2,
+    "title": "лупа",
+    "sheet": "art0.png",
+    "row": 1,
+    "column": 3,
+    "file": "studio/tiles/2.png"
+  },
+  {
+    "id": 3,
+    "title": "закрытое лицо",
+    "sheet": "art0.png",
+    "row": 2,
+    "column": 1,
+    "file": "studio/tiles/3.png"
+  },
+  {
+    "id": 4,
+    "title": "гермодверь",
+    "sheet": "art0.png",
+    "row": 2,
+    "column": 2,
+    "file": "studio/tiles/4.png"
+  },
+  {
+    "id": 5,
+    "title": "часы",
+    "sheet": "art0.png",
+    "row": 2,
+    "column": 3,
+    "file": "studio/tiles/5.png"
+  },
+  {
+    "id": 6,
+    "title": "дом",
+    "sheet": "art0.png",
+    "row": 3,
+    "column": 1,
+    "file": "studio/tiles/6.png"
+  },
+  {
+    "id": 7,
+    "title": "лавр",
+    "sheet": "art0.png",
+    "row": 3,
+    "column": 2,
+    "file": "studio/tiles/7.png"
+  },
+  {
+    "id": 8,
+    "title": "глобус",
+    "sheet": "art0.png",
+    "row": 3,
+    "column": 3,
+    "file": "studio/tiles/8.png"
+  },
+  {
+    "id": 9,
+    "title": "бегущий",
+    "sheet": "art1.png",
+    "row": 1,
+    "column": 1,
+    "file": "studio/tiles/9.png"
+  },
+  {
+    "id": 10,
+    "title": "трещина",
+    "sheet": "art1.png",
+    "row": 1,
+    "column": 2,
+    "file": "studio/tiles/10.png"
+  },
+  {
+    "id": 11,
+    "title": "вертолёт",
+    "sheet": "art1.png",
+    "row": 1,
+    "column": 3,
+    "file": "studio/tiles/11.png"
+  },
+  {
+    "id": 12,
+    "title": "альбом",
+    "sheet": "art1.png",
+    "row": 2,
+    "column": 1,
+    "file": "studio/tiles/12.png"
+  },
+  {
+    "id": 13,
+    "title": "камера",
+    "sheet": "art1.png",
+    "row": 2,
+    "column": 2,
+    "file": "studio/tiles/13.png"
+  },
+  {
+    "id": 14,
+    "title": "ухо на плите",
+    "sheet": "art1.png",
+    "row": 2,
+    "column": 3,
+    "file": "studio/tiles/14.png"
+  },
+  {
+    "id": 15,
+    "title": "дорога",
+    "sheet": "art1.png",
+    "row": 3,
+    "column": 1,
+    "file": "studio/tiles/15.png"
+  },
+  {
+    "id": 16,
+    "title": "бинокль",
+    "sheet": "art1.png",
+    "row": 3,
+    "column": 2,
+    "file": "studio/tiles/16.png"
+  },
+  {
+    "id": 17,
+    "title": "крик",
+    "sheet": "art1.png",
+    "row": 3,
+    "column": 3,
+    "file": "studio/tiles/17.png"
+  },
+  {
+    "id": 18,
+    "title": "оптика",
+    "sheet": "art2.png",
+    "row": 1,
+    "column": 1,
+    "file": "studio/tiles/18.png"
+  },
+  {
+    "id": 19,
+    "title": "чип",
+    "sheet": "art2.png",
+    "row": 1,
+    "column": 2,
+    "file": "studio/tiles/19.png"
+  },
+  {
+    "id": 20,
+    "title": "сетчатка",
+    "sheet": "art2.png",
+    "row": 1,
+    "column": 3,
+    "file": "studio/tiles/20.png"
+  },
+  {
+    "id": 21,
+    "title": "учёный",
+    "sheet": "art2.png",
+    "row": 2,
+    "column": 1,
+    "file": "studio/tiles/21.png"
+  },
+  {
+    "id": 22,
+    "title": "бюст с повязкой",
+    "sheet": "art2.png",
+    "row": 2,
+    "column": 2,
+    "file": "studio/tiles/22.png"
+  },
+  {
+    "id": 23,
+    "title": "объектив",
+    "sheet": "art2.png",
+    "row": 2,
+    "column": 3,
+    "file": "studio/tiles/23.png"
+  },
+  {
+    "id": 24,
+    "title": "стена с фото",
+    "sheet": "art2.png",
+    "row": 3,
+    "column": 1,
+    "file": "studio/tiles/24.png"
+  },
+  {
+    "id": 25,
+    "title": "камера-куб",
+    "sheet": "art2.png",
+    "row": 3,
+    "column": 2,
+    "file": "studio/tiles/25.png"
+  },
+  {
+    "id": 26,
+    "title": "череп",
+    "sheet": "art2.png",
+    "row": 3,
+    "column": 3,
+    "file": "studio/tiles/26.png"
+  }
+]

@@ -1,0 +1,11 @@
+90 1824 60.8
+{'streams': [{'codec_name': 'h264', 'width': 720, 'height': 1280, 'r_frame_rate': '30/1', 'duration': '60.800000', 'nb_frames': '1824'}, {'codec_name': 'aac', 'sample_rate': '48000', 'channels': 2, 'r_frame_rate': '0/0', 'duration': '60.800000', 'nb_frames': '2851'}], 'black': [], 'still': 4, 'loop': 1.1014756944444444, 'count': 1824}
+{'streams': [{'codec_name': 'h264', 'width': 720, 'height': 1280, 'r_frame_rate': '30/1', 'duration': '60.800000', 'nb_frames': '1824'}, {'codec_name': 'aac', 'sample_rate': '48000', 'channels': 2, 'r_frame_rate': '0/0', 'duration': '60.800000', 'nb_frames': '2851'}], 'black': [], 'still': 4, 'loop': 1.1014756944444444, 'count': 1824}
+89a4a975323e8942d100d92f38c97788cb3228a130fb8d32b45d4742c6edd88a  FourPixels-no-music.mp4
+7aeda5f08b6c6b9ab2456a7a2785d5ee6004fe203e9a1fb7215736c0e17be7d9  FourPixels.mp4
+62d1b573daaa04d09dc94a5cc8c5f16f834075b28944fe18b185896796f2fd6a  build/board.jpg
+928dd0e62183b4c9a7e3c8f9b303db0e164cf87275c23755e674a25d4f61870f  build/result.jpg
+8ea175ab505d2476a8f23506b0e23ca8b3ff932c45c14c376a67e70517e54a8c  archive/FourPixels-no-music.mp4
+a45c3e48fa69e94462bd1af4f07f705961bdf3af88b1ce7b7cc18518bf37f046  archive/FourPixels.mp4
+62d1b573daaa04d09dc94a5cc8c5f16f834075b28944fe18b185896796f2fd6a  archive/build/board.jpg
+675741f94a715221ce968704d08d51242b23581c02ce4124c45ce10e82239449  archive/build/result.jpg
